@@ -1,0 +1,501 @@
+worker_id,name,phone,zone_id,city,area,platform,avg_daily_hours,monthly_earnings,trust_score,weeks_active,plan
+WKR-00001,Rahul Pillai,+918560195420,DEL-CP,Delhi NCR,Connaught Place,Swiggy,12.0,21050,0.935,2,Shield Max
+WKR-00002,Lakshmi Reddy,+919992062568,DEL-CP,Delhi NCR,Connaught Place,Both,13.0,16977,0.47,85,Shield Core
+WKR-00003,Rahul Pandey,+919924359354,MUM-AND,Mumbai,Andheri,Both,11.6,13624,0.924,78,Shield Core
+WKR-00004,Rajesh Chauhan,+919306826656,BLR-WHT,Bengaluru,Whitefield,Both,7.9,23118,0.873,78,Shield Max
+WKR-00005,Amit Yadav,+918971641121,DEL-GGN,Delhi NCR,Gurgaon,Both,6.1,21844,0.405,21,Shield Core
+WKR-00006,Kavita Kumar,+917167926381,MUM-AND,Mumbai,Andheri,Swiggy,9.2,22383,0.591,16,Shield Lite
+WKR-00007,Suresh Chauhan,+919728373351,BLR-WHT,Bengaluru,Whitefield,Both,13.1,19572,0.321,87,Shield Core
+WKR-00008,Priya Thakur,+917981780599,BLR-WHT,Bengaluru,Whitefield,Swiggy,8.2,21509,0.723,16,Shield Max
+WKR-00009,Suresh Yadav,+919452579358,HYD-HIB,Hyderabad,HITEC City,Zomato,12.2,17564,0.385,29,Shield Core
+WKR-00010,Vijay Joshi,+918058979021,HYD-HIB,Hyderabad,HITEC City,Swiggy,10.0,15942,0.651,20,Shield Lite
+WKR-00011,Lakshmi Pillai,+918998567272,BLR-KRM,Bengaluru,Koramangala,Zomato,9.8,22546,0.542,24,Shield Max
+WKR-00012,Mahesh Singh,+918763454541,CHN-T-NAG,Chennai,T. Nagar,Zomato,8.0,19984,0.948,21,Shield Core
+WKR-00013,Ravi Reddy,+917237363389,DEL-NOI,Delhi NCR,Noida Sec 18,Swiggy,12.8,17355,0.957,17,Shield Lite
+WKR-00014,Deepak Reddy,+917206543999,MUM-DRV,Mumbai,Dharavi,Zomato,7.0,13577,0.479,6,Shield Core
+WKR-00015,Rajesh Thakur,+917708448767,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,8.0,20721,0.66,12,Shield Core
+WKR-00016,Mohan Joshi,+917549973785,BLR-KRM,Bengaluru,Koramangala,Zomato,12.4,21462,0.614,61,Shield Core
+WKR-00017,Lakshmi Verma,+917566096791,HYD-HIB,Hyderabad,HITEC City,Swiggy,10.9,21040,0.345,76,Shield Lite
+WKR-00018,Rajesh Nair,+918634892840,DEL-NOI,Delhi NCR,Noida Sec 18,Swiggy,6.1,24257,0.767,58,Shield Core
+WKR-00019,Priya Chauhan,+918678295985,BLR-INR,Bengaluru,Indiranagar,Zomato,6.9,17142,0.826,97,Shield Lite
+WKR-00020,Sunita Reddy,+919445466434,MUM-AND,Mumbai,Andheri,Zomato,6.1,20771,0.647,3,Shield Core
+WKR-00021,Anita Reddy,+919833327164,CHN-T-NAG,Chennai,T. Nagar,Zomato,9.8,27830,0.927,76,Shield Core
+WKR-00022,Suresh Das,+918720232977,BLR-KRM,Bengaluru,Koramangala,Both,7.3,16034,0.573,24,Shield Core
+WKR-00023,Pooja Joshi,+919848718726,BLR-WHT,Bengaluru,Whitefield,Zomato,7.1,20102,0.317,11,Shield Lite
+WKR-00024,Kiran Joshi,+919507465804,BLR-KRM,Bengaluru,Koramangala,Swiggy,7.5,19448,0.921,77,Shield Lite
+WKR-00025,Dinesh Chauhan,+919411625970,BLR-KRM,Bengaluru,Koramangala,Zomato,6.1,22013,0.526,3,Shield Lite
+WKR-00026,Lakshmi Yadav,+919967557252,CHN-T-NAG,Chennai,T. Nagar,Both,11.5,14528,0.455,22,Shield Core
+WKR-00027,Dinesh Nair,+917384068212,BLR-INR,Bengaluru,Indiranagar,Both,11.0,18484,0.663,69,Shield Lite
+WKR-00028,Deepak Mishra,+919064330274,PUN-KTH,Pune,Kothrud,Zomato,7.9,24491,0.305,51,Shield Max
+WKR-00029,Priya Sharma,+918821736376,DEL-CP,Delhi NCR,Connaught Place,Zomato,11.7,23767,0.928,92,Shield Core
+WKR-00030,Deepak Joshi,+918859487319,MUM-AND,Mumbai,Andheri,Zomato,6.8,16634,0.972,5,Shield Core
+WKR-00031,Mohan Thakur,+917378810601,MUM-BDR,Mumbai,Bandra,Swiggy,6.5,12056,0.935,30,Shield Core
+WKR-00032,Rahul Das,+918211858523,HYD-HIB,Hyderabad,HITEC City,Both,12.1,25419,0.885,64,Shield Max
+WKR-00033,Anita Kumar,+919445659831,MUM-DRV,Mumbai,Dharavi,Both,6.4,20782,0.95,31,Shield Lite
+WKR-00034,Mohan Mishra,+919621489566,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,12.3,18550,0.57,22,Shield Max
+WKR-00035,Arjun Pillai,+918710766449,MUM-DRV,Mumbai,Dharavi,Both,10.0,21305,0.919,59,Shield Core
+WKR-00036,Arjun Pillai,+918617234529,BLR-WHT,Bengaluru,Whitefield,Swiggy,9.9,12805,0.631,60,Shield Lite
+WKR-00037,Arjun Kumar,+919336492511,HYD-HIB,Hyderabad,HITEC City,Swiggy,12.0,16803,0.509,102,Shield Max
+WKR-00038,Ganesh Thakur,+919605645464,MUM-DRV,Mumbai,Dharavi,Zomato,9.9,24763,0.335,39,Shield Lite
+WKR-00039,Ravi Kumar,+917033775139,MUM-AND,Mumbai,Andheri,Swiggy,6.2,17570,0.513,9,Shield Core
+WKR-00040,Geeta Sharma,+918706262079,BLR-KRM,Bengaluru,Koramangala,Swiggy,12.5,25704,0.698,13,Shield Lite
+WKR-00041,Sanjay Chauhan,+917085731013,HYD-HIB,Hyderabad,HITEC City,Both,9.1,18452,0.775,47,Shield Core
+WKR-00042,Ramesh Verma,+917964065693,CHN-T-NAG,Chennai,T. Nagar,Zomato,11.5,22013,0.647,85,Shield Lite
+WKR-00043,Ganesh Verma,+919027956992,PUN-KTH,Pune,Kothrud,Both,7.9,12241,0.65,21,Shield Lite
+WKR-00044,Dinesh Chauhan,+918233118094,MUM-BDR,Mumbai,Bandra,Both,9.7,23605,0.685,73,Shield Max
+WKR-00045,Ramesh Chauhan,+919489986592,PUN-KTH,Pune,Kothrud,Zomato,11.3,26009,0.458,38,Shield Lite
+WKR-00046,Dinesh Yadav,+919020893395,MUM-DRV,Mumbai,Dharavi,Both,6.2,13872,0.382,87,Shield Lite
+WKR-00047,Amit Verma,+917532485403,BLR-KRM,Bengaluru,Koramangala,Swiggy,6.8,13102,0.674,75,Shield Core
+WKR-00048,Pooja Verma,+918154884766,CHN-T-NAG,Chennai,T. Nagar,Zomato,13.5,24377,0.67,10,Shield Lite
+WKR-00049,Ganesh Thakur,+918375970498,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,7.4,16873,0.479,52,Shield Core
+WKR-00050,Deepak Das,+918639744468,BLR-WHT,Bengaluru,Whitefield,Zomato,11.9,24583,0.601,94,Shield Lite
+WKR-00051,Pooja Yadav,+917178386867,CHN-T-NAG,Chennai,T. Nagar,Swiggy,11.2,27733,0.762,1,Shield Core
+WKR-00052,Pooja Patel,+918139969028,BLR-WHT,Bengaluru,Whitefield,Swiggy,9.9,27229,0.344,87,Shield Core
+WKR-00053,Neha Patel,+918954798443,MUM-AND,Mumbai,Andheri,Zomato,8.7,25009,0.651,93,Shield Core
+WKR-00054,Ganesh Mishra,+917166520218,BLR-INR,Bengaluru,Indiranagar,Swiggy,8.9,15822,0.421,98,Shield Lite
+WKR-00055,Deepak Thakur,+919807563404,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,6.6,20768,0.846,8,Shield Core
+WKR-00056,Vijay Singh,+917899185910,PUN-KTH,Pune,Kothrud,Swiggy,12.5,26157,0.363,77,Shield Lite
+WKR-00057,Mohan Reddy,+917567919232,HYD-HIB,Hyderabad,HITEC City,Zomato,10.9,23133,0.506,22,Shield Lite
+WKR-00058,Amit Yadav,+919390451900,MUM-DRV,Mumbai,Dharavi,Both,12.8,22870,0.944,89,Shield Lite
+WKR-00059,Lakshmi Thakur,+918377576825,BLR-INR,Bengaluru,Indiranagar,Zomato,12.3,26867,0.461,82,Shield Lite
+WKR-00060,Sanjay Das,+918526837147,CHN-T-NAG,Chennai,T. Nagar,Zomato,8.0,14686,0.982,32,Shield Lite
+WKR-00061,Amit Singh,+917473674307,HYD-HIB,Hyderabad,HITEC City,Swiggy,9.2,19187,0.325,100,Shield Core
+WKR-00062,Mohan Nair,+918616152697,CHN-T-NAG,Chennai,T. Nagar,Both,9.3,26320,0.585,64,Shield Lite
+WKR-00063,Neha Gupta,+918995979191,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,9.7,20627,0.441,80,Shield Core
+WKR-00064,Kavita Pandey,+917497197772,MUM-BDR,Mumbai,Bandra,Zomato,14.0,12327,0.417,4,Shield Core
+WKR-00065,Rajesh Thakur,+919580174199,DEL-GGN,Delhi NCR,Gurgaon,Zomato,7.7,12597,0.389,49,Shield Core
+WKR-00066,Anita Singh,+918732732623,HYD-HIB,Hyderabad,HITEC City,Zomato,10.3,24876,0.983,91,Shield Core
+WKR-00067,Pooja Patel,+919812446853,PUN-KTH,Pune,Kothrud,Zomato,8.8,12744,0.525,98,Shield Max
+WKR-00068,Lakshmi Mishra,+919348529380,DEL-CP,Delhi NCR,Connaught Place,Zomato,11.4,19990,0.445,3,Shield Core
+WKR-00069,Arun Mishra,+917298862818,DEL-CP,Delhi NCR,Connaught Place,Zomato,6.1,16180,0.384,78,Shield Core
+WKR-00070,Kiran Das,+917968249968,MUM-AND,Mumbai,Andheri,Zomato,6.4,12168,0.948,15,Shield Core
+WKR-00071,Geeta Yadav,+919601431631,CHN-T-NAG,Chennai,T. Nagar,Zomato,8.0,27163,0.715,95,Shield Core
+WKR-00072,Ganesh Patel,+917645352503,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,13.1,25916,0.681,31,Shield Core
+WKR-00073,Anita Gupta,+917654963159,DEL-CP,Delhi NCR,Connaught Place,Swiggy,6.8,14115,0.301,77,Shield Max
+WKR-00074,Meena Sharma,+917995031760,HYD-HIB,Hyderabad,HITEC City,Swiggy,9.1,13118,0.843,43,Shield Core
+WKR-00075,Mohan Yadav,+919973758385,PUN-KTH,Pune,Kothrud,Zomato,9.8,15984,0.951,17,Shield Lite
+WKR-00076,Deepak Pandey,+919747569324,PUN-KTH,Pune,Kothrud,Swiggy,6.8,23767,0.303,18,Shield Core
+WKR-00077,Mahesh Pillai,+919941373059,CHN-T-NAG,Chennai,T. Nagar,Zomato,7.2,19716,0.692,52,Shield Core
+WKR-00078,Kavita Reddy,+918104541450,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,11.0,21686,0.417,76,Shield Core
+WKR-00079,Rajesh Mishra,+919321851172,DEL-GGN,Delhi NCR,Gurgaon,Both,13.6,12016,0.534,89,Shield Lite
+WKR-00080,Anita Pandey,+918361248742,BLR-INR,Bengaluru,Indiranagar,Zomato,8.5,26933,0.903,46,Shield Max
+WKR-00081,Arjun Reddy,+919148363063,BLR-INR,Bengaluru,Indiranagar,Swiggy,13.5,21921,0.359,80,Shield Lite
+WKR-00082,Ramesh Sharma,+919613266545,MUM-AND,Mumbai,Andheri,Both,8.1,19944,0.535,47,Shield Lite
+WKR-00083,Sanjay Nair,+917154858910,HYD-HIB,Hyderabad,HITEC City,Zomato,12.1,19610,0.742,103,Shield Core
+WKR-00084,Neha Gupta,+919467576730,MUM-DRV,Mumbai,Dharavi,Zomato,9.2,15281,0.447,39,Shield Lite
+WKR-00085,Geeta Verma,+917186660650,MUM-BDR,Mumbai,Bandra,Both,11.8,17970,0.657,94,Shield Lite
+WKR-00086,Anita Mishra,+918009198692,MUM-BDR,Mumbai,Bandra,Swiggy,6.9,27718,0.327,45,Shield Lite
+WKR-00087,Sunita Thakur,+917747137771,MUM-BDR,Mumbai,Bandra,Zomato,13.6,14355,0.348,69,Shield Core
+WKR-00088,Suresh Nair,+919908757964,BLR-KRM,Bengaluru,Koramangala,Zomato,11.5,16047,0.779,11,Shield Max
+WKR-00089,Dinesh Mishra,+918161523113,DEL-NOI,Delhi NCR,Noida Sec 18,Both,12.3,17929,0.955,85,Shield Lite
+WKR-00090,Amit Patel,+919986885564,CHN-T-NAG,Chennai,T. Nagar,Swiggy,7.3,21312,0.977,17,Shield Core
+WKR-00091,Rahul Chauhan,+919152576330,DEL-GGN,Delhi NCR,Gurgaon,Zomato,11.5,27980,0.809,43,Shield Core
+WKR-00092,Dinesh Joshi,+917229771424,PUN-KTH,Pune,Kothrud,Zomato,7.0,20103,0.982,17,Shield Lite
+WKR-00093,Mahesh Singh,+917564540460,MUM-BDR,Mumbai,Bandra,Swiggy,9.4,13228,0.811,78,Shield Lite
+WKR-00094,Mohan Chauhan,+917539136677,DEL-CP,Delhi NCR,Connaught Place,Swiggy,8.8,13720,0.493,30,Shield Max
+WKR-00095,Dinesh Patel,+918820081576,MUM-DRV,Mumbai,Dharavi,Zomato,13.7,13673,0.892,33,Shield Max
+WKR-00096,Ramesh Thakur,+917991910100,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,10.5,27181,0.948,10,Shield Lite
+WKR-00097,Neha Chauhan,+919224552254,MUM-DRV,Mumbai,Dharavi,Both,11.8,17488,0.458,12,Shield Core
+WKR-00098,Dinesh Pandey,+918058444220,HYD-HIB,Hyderabad,HITEC City,Zomato,9.5,22963,0.586,67,Shield Max
+WKR-00099,Kiran Joshi,+918037871211,HYD-HIB,Hyderabad,HITEC City,Swiggy,10.7,21188,0.719,95,Shield Core
+WKR-00100,Priya Yadav,+919184961829,BLR-INR,Bengaluru,Indiranagar,Zomato,11.1,18290,0.599,51,Shield Core
+WKR-00101,Suresh Nair,+919211263023,BLR-INR,Bengaluru,Indiranagar,Zomato,11.7,23702,0.486,48,Shield Lite
+WKR-00102,Ganesh Singh,+919659172932,MUM-BDR,Mumbai,Bandra,Both,13.8,25452,0.915,48,Shield Lite
+WKR-00103,Mahesh Das,+919668364942,PUN-KTH,Pune,Kothrud,Swiggy,10.4,14791,0.334,31,Shield Lite
+WKR-00104,Sunita Gupta,+918808537491,MUM-AND,Mumbai,Andheri,Both,10.1,24279,0.857,26,Shield Core
+WKR-00105,Lakshmi Pillai,+917964922587,BLR-KRM,Bengaluru,Koramangala,Zomato,9.7,27724,0.592,96,Shield Lite
+WKR-00106,Geeta Thakur,+918534395938,MUM-AND,Mumbai,Andheri,Both,13.3,16641,0.905,74,Shield Core
+WKR-00107,Ramesh Verma,+918535492636,MUM-AND,Mumbai,Andheri,Swiggy,12.0,12796,0.424,30,Shield Max
+WKR-00108,Sanjay Kumar,+918624837367,MUM-AND,Mumbai,Andheri,Zomato,9.4,20802,0.699,91,Shield Core
+WKR-00109,Meena Pillai,+919259967791,HYD-HIB,Hyderabad,HITEC City,Swiggy,7.6,20863,0.353,45,Shield Max
+WKR-00110,Dinesh Verma,+917600851788,PUN-KTH,Pune,Kothrud,Zomato,9.6,24621,0.943,51,Shield Core
+WKR-00111,Pooja Reddy,+918886728667,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,8.2,17155,0.663,34,Shield Core
+WKR-00112,Geeta Yadav,+919853565646,DEL-GGN,Delhi NCR,Gurgaon,Zomato,12.8,26050,0.371,4,Shield Core
+WKR-00113,Anita Gupta,+918846175494,DEL-NOI,Delhi NCR,Noida Sec 18,Swiggy,8.3,18225,0.354,28,Shield Core
+WKR-00114,Kavita Chauhan,+919037144234,BLR-KRM,Bengaluru,Koramangala,Swiggy,7.9,22605,0.556,11,Shield Max
+WKR-00115,Kiran Mishra,+918146345504,CHN-T-NAG,Chennai,T. Nagar,Swiggy,8.6,14546,0.601,76,Shield Core
+WKR-00116,Dinesh Joshi,+917417996321,DEL-CP,Delhi NCR,Connaught Place,Both,13.2,22883,0.995,12,Shield Core
+WKR-00117,Sunita Gupta,+919350549861,MUM-AND,Mumbai,Andheri,Zomato,13.2,15539,0.515,98,Shield Max
+WKR-00118,Dinesh Joshi,+919965297846,MUM-AND,Mumbai,Andheri,Zomato,12.3,18888,0.8,96,Shield Lite
+WKR-00119,Anita Nair,+918214978224,DEL-CP,Delhi NCR,Connaught Place,Swiggy,10.1,16667,0.673,94,Shield Max
+WKR-00120,Ramesh Nair,+919560471453,DEL-NOI,Delhi NCR,Noida Sec 18,Swiggy,7.9,24170,0.837,33,Shield Core
+WKR-00121,Ganesh Reddy,+919552980043,MUM-BDR,Mumbai,Bandra,Both,8.8,21561,0.802,93,Shield Max
+WKR-00122,Kavita Pandey,+919224971564,MUM-AND,Mumbai,Andheri,Swiggy,11.3,21551,0.906,7,Shield Core
+WKR-00123,Arjun Verma,+917082669789,BLR-WHT,Bengaluru,Whitefield,Both,9.5,20795,0.737,64,Shield Lite
+WKR-00124,Kiran Kumar,+918306764487,MUM-DRV,Mumbai,Dharavi,Zomato,10.1,24616,0.439,35,Shield Core
+WKR-00125,Lakshmi Reddy,+918475096486,BLR-WHT,Bengaluru,Whitefield,Zomato,7.1,14676,0.502,81,Shield Lite
+WKR-00126,Kiran Yadav,+918674834151,BLR-WHT,Bengaluru,Whitefield,Swiggy,9.7,20752,0.925,27,Shield Core
+WKR-00127,Arjun Gupta,+919663972207,MUM-AND,Mumbai,Andheri,Both,6.4,25942,0.711,6,Shield Lite
+WKR-00128,Anita Thakur,+918120647412,BLR-INR,Bengaluru,Indiranagar,Swiggy,9.8,17093,0.776,33,Shield Core
+WKR-00129,Neha Verma,+918216096070,BLR-KRM,Bengaluru,Koramangala,Swiggy,10.5,12096,0.757,5,Shield Core
+WKR-00130,Arjun Kumar,+917858374132,BLR-KRM,Bengaluru,Koramangala,Zomato,7.7,12299,0.305,99,Shield Lite
+WKR-00131,Mahesh Gupta,+917521859054,BLR-KRM,Bengaluru,Koramangala,Swiggy,6.6,25359,0.567,32,Shield Max
+WKR-00132,Mohan Das,+917338685987,MUM-DRV,Mumbai,Dharavi,Zomato,9.6,22788,0.713,42,Shield Max
+WKR-00133,Lakshmi Reddy,+918309147498,CHN-T-NAG,Chennai,T. Nagar,Both,8.1,25687,0.621,29,Shield Core
+WKR-00134,Rajesh Pillai,+917013834158,MUM-BDR,Mumbai,Bandra,Both,12.5,24054,0.609,31,Shield Core
+WKR-00135,Neha Reddy,+917946057972,MUM-AND,Mumbai,Andheri,Zomato,10.0,19040,0.826,58,Shield Max
+WKR-00136,Dinesh Verma,+918534115385,MUM-AND,Mumbai,Andheri,Both,10.4,24962,0.595,68,Shield Max
+WKR-00137,Pooja Verma,+917719262288,MUM-DRV,Mumbai,Dharavi,Zomato,8.0,15500,0.924,88,Shield Max
+WKR-00138,Priya Sharma,+919994032295,PUN-KTH,Pune,Kothrud,Zomato,13.6,14176,0.395,15,Shield Core
+WKR-00139,Ganesh Thakur,+918366947612,BLR-KRM,Bengaluru,Koramangala,Both,6.5,18699,0.723,16,Shield Lite
+WKR-00140,Pooja Das,+917545587620,MUM-AND,Mumbai,Andheri,Zomato,9.3,18946,0.387,11,Shield Max
+WKR-00141,Dinesh Thakur,+919825311824,BLR-KRM,Bengaluru,Koramangala,Zomato,8.0,14415,0.693,97,Shield Core
+WKR-00142,Arun Sharma,+917494593075,MUM-AND,Mumbai,Andheri,Zomato,11.6,14063,0.872,77,Shield Core
+WKR-00143,Priya Singh,+918242426921,BLR-KRM,Bengaluru,Koramangala,Swiggy,10.9,12596,0.727,15,Shield Core
+WKR-00144,Rahul Patel,+919125797193,BLR-INR,Bengaluru,Indiranagar,Zomato,12.8,25503,0.723,42,Shield Core
+WKR-00145,Ganesh Reddy,+919798680904,BLR-WHT,Bengaluru,Whitefield,Zomato,8.4,16003,0.516,86,Shield Core
+WKR-00146,Ganesh Gupta,+919250911163,PUN-KTH,Pune,Kothrud,Swiggy,10.8,21481,0.517,100,Shield Core
+WKR-00147,Ravi Nair,+917943068786,PUN-KTH,Pune,Kothrud,Zomato,6.9,23437,0.822,29,Shield Core
+WKR-00148,Rajesh Das,+918169863198,DEL-CP,Delhi NCR,Connaught Place,Swiggy,12.5,19058,0.341,101,Shield Core
+WKR-00149,Arun Kumar,+918044360726,BLR-KRM,Bengaluru,Koramangala,Zomato,8.9,26174,0.569,34,Shield Lite
+WKR-00150,Ravi Nair,+918856995471,MUM-AND,Mumbai,Andheri,Zomato,11.4,14991,0.564,14,Shield Core
+WKR-00151,Geeta Joshi,+919902224955,DEL-GGN,Delhi NCR,Gurgaon,Both,6.5,12603,0.807,81,Shield Lite
+WKR-00152,Suresh Mishra,+917035978231,BLR-KRM,Bengaluru,Koramangala,Zomato,6.6,19547,0.959,1,Shield Core
+WKR-00153,Mahesh Gupta,+918132029518,BLR-KRM,Bengaluru,Koramangala,Zomato,12.0,27505,0.359,3,Shield Core
+WKR-00154,Kavita Kumar,+919986629394,PUN-KTH,Pune,Kothrud,Swiggy,8.5,19947,0.826,95,Shield Core
+WKR-00155,Sunita Kumar,+917266120084,HYD-HIB,Hyderabad,HITEC City,Zomato,12.7,16543,0.63,61,Shield Lite
+WKR-00156,Ramesh Patel,+917996667474,MUM-AND,Mumbai,Andheri,Swiggy,13.0,26194,0.709,42,Shield Core
+WKR-00157,Priya Patel,+917867872497,BLR-KRM,Bengaluru,Koramangala,Swiggy,12.9,18606,0.974,25,Shield Core
+WKR-00158,Arun Chauhan,+918342123463,MUM-AND,Mumbai,Andheri,Zomato,10.6,21818,0.989,71,Shield Max
+WKR-00159,Ganesh Thakur,+918133983980,BLR-INR,Bengaluru,Indiranagar,Swiggy,10.5,27191,0.429,62,Shield Lite
+WKR-00160,Kiran Mishra,+919308642037,DEL-CP,Delhi NCR,Connaught Place,Swiggy,9.5,14625,0.862,44,Shield Max
+WKR-00161,Rajesh Mishra,+918018621171,DEL-CP,Delhi NCR,Connaught Place,Swiggy,11.0,23194,0.313,26,Shield Core
+WKR-00162,Kavita Chauhan,+917503317192,HYD-HIB,Hyderabad,HITEC City,Swiggy,10.8,15817,0.302,57,Shield Lite
+WKR-00163,Kavita Sharma,+917580954758,BLR-WHT,Bengaluru,Whitefield,Zomato,14.0,18241,0.472,46,Shield Max
+WKR-00164,Priya Singh,+918314529674,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,7.9,13038,0.985,15,Shield Core
+WKR-00165,Kiran Patel,+918618191856,MUM-BDR,Mumbai,Bandra,Both,8.6,20514,0.898,99,Shield Lite
+WKR-00166,Dinesh Patel,+919856257937,BLR-INR,Bengaluru,Indiranagar,Zomato,10.7,12059,0.316,61,Shield Core
+WKR-00167,Mohan Nair,+918712222190,MUM-BDR,Mumbai,Bandra,Swiggy,6.4,24097,0.9,67,Shield Lite
+WKR-00168,Sunita Pillai,+917436286014,BLR-WHT,Bengaluru,Whitefield,Swiggy,12.7,14082,0.63,87,Shield Core
+WKR-00169,Sunita Pillai,+917481663935,BLR-INR,Bengaluru,Indiranagar,Zomato,6.2,20121,0.935,50,Shield Lite
+WKR-00170,Neha Joshi,+917333363062,MUM-AND,Mumbai,Andheri,Zomato,12.1,18010,0.941,50,Shield Max
+WKR-00171,Neha Gupta,+917638826512,BLR-WHT,Bengaluru,Whitefield,Swiggy,11.5,24933,0.643,88,Shield Core
+WKR-00172,Sunita Mishra,+917278289405,BLR-INR,Bengaluru,Indiranagar,Both,7.3,27754,0.53,95,Shield Lite
+WKR-00173,Kiran Nair,+917669452356,DEL-CP,Delhi NCR,Connaught Place,Both,10.3,22219,0.752,99,Shield Max
+WKR-00174,Ganesh Yadav,+918777682826,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,10.4,24624,0.904,58,Shield Lite
+WKR-00175,Arun Chauhan,+918715072476,MUM-DRV,Mumbai,Dharavi,Swiggy,6.4,23171,0.652,34,Shield Lite
+WKR-00176,Meena Mishra,+917290734710,HYD-HIB,Hyderabad,HITEC City,Swiggy,12.5,18580,0.77,26,Shield Core
+WKR-00177,Lakshmi Singh,+919556272913,BLR-KRM,Bengaluru,Koramangala,Swiggy,13.4,26850,0.823,73,Shield Lite
+WKR-00178,Sunita Chauhan,+917151994617,BLR-INR,Bengaluru,Indiranagar,Swiggy,7.7,15712,0.865,40,Shield Core
+WKR-00179,Kavita Sharma,+919409931937,BLR-INR,Bengaluru,Indiranagar,Zomato,10.5,20463,0.735,1,Shield Core
+WKR-00180,Pooja Chauhan,+919303612994,MUM-BDR,Mumbai,Bandra,Swiggy,9.4,14933,0.715,1,Shield Lite
+WKR-00181,Neha Thakur,+918025989981,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,9.4,13918,0.854,75,Shield Max
+WKR-00182,Mahesh Pillai,+919138688464,BLR-INR,Bengaluru,Indiranagar,Swiggy,14.0,15234,0.887,80,Shield Core
+WKR-00183,Arjun Reddy,+918779798089,PUN-KTH,Pune,Kothrud,Zomato,7.2,22600,0.38,27,Shield Max
+WKR-00184,Mahesh Mishra,+917511368244,CHN-T-NAG,Chennai,T. Nagar,Swiggy,6.8,12988,0.788,39,Shield Core
+WKR-00185,Ramesh Das,+918720487789,DEL-GGN,Delhi NCR,Gurgaon,Zomato,8.8,21268,0.413,58,Shield Core
+WKR-00186,Dinesh Joshi,+918757629844,MUM-DRV,Mumbai,Dharavi,Both,8.8,13920,0.924,8,Shield Core
+WKR-00187,Priya Joshi,+917473478586,DEL-NOI,Delhi NCR,Noida Sec 18,Both,13.0,17163,0.842,24,Shield Lite
+WKR-00188,Deepak Das,+917242810045,MUM-BDR,Mumbai,Bandra,Both,8.9,22086,0.649,8,Shield Core
+WKR-00189,Deepak Pillai,+917826879012,BLR-KRM,Bengaluru,Koramangala,Swiggy,12.7,17485,0.903,42,Shield Max
+WKR-00190,Arun Kumar,+917389428854,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,12.6,20008,0.77,103,Shield Core
+WKR-00191,Lakshmi Reddy,+919074016718,DEL-CP,Delhi NCR,Connaught Place,Swiggy,7.6,15223,0.739,8,Shield Core
+WKR-00192,Kavita Sharma,+919547914395,DEL-NOI,Delhi NCR,Noida Sec 18,Both,13.4,15248,0.643,22,Shield Core
+WKR-00193,Rahul Singh,+918769417409,BLR-WHT,Bengaluru,Whitefield,Swiggy,9.3,17100,0.655,14,Shield Max
+WKR-00194,Sunita Singh,+918081887062,MUM-DRV,Mumbai,Dharavi,Swiggy,12.6,25471,0.625,92,Shield Core
+WKR-00195,Ganesh Singh,+918398699722,PUN-KTH,Pune,Kothrud,Zomato,8.4,14291,0.363,39,Shield Lite
+WKR-00196,Dinesh Kumar,+918537161783,CHN-T-NAG,Chennai,T. Nagar,Zomato,13.8,27759,0.835,87,Shield Lite
+WKR-00197,Dinesh Mishra,+919938069026,CHN-T-NAG,Chennai,T. Nagar,Swiggy,6.1,19421,0.495,73,Shield Core
+WKR-00198,Mohan Reddy,+919987677383,BLR-INR,Bengaluru,Indiranagar,Swiggy,9.2,27440,0.81,90,Shield Core
+WKR-00199,Deepak Pillai,+918436738911,BLR-KRM,Bengaluru,Koramangala,Zomato,13.6,19373,0.365,14,Shield Max
+WKR-00200,Priya Pillai,+919009979315,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,12.0,17921,0.609,82,Shield Core
+WKR-00201,Ramesh Singh,+919111185129,HYD-HIB,Hyderabad,HITEC City,Zomato,12.9,17754,0.612,5,Shield Core
+WKR-00202,Mahesh Yadav,+917653571645,DEL-GGN,Delhi NCR,Gurgaon,Zomato,9.2,15046,0.746,68,Shield Core
+WKR-00203,Amit Patel,+919680135925,MUM-BDR,Mumbai,Bandra,Zomato,13.2,20083,0.412,41,Shield Core
+WKR-00204,Mohan Kumar,+917721866378,MUM-AND,Mumbai,Andheri,Zomato,9.0,14915,0.354,45,Shield Lite
+WKR-00205,Lakshmi Thakur,+917809954035,BLR-WHT,Bengaluru,Whitefield,Zomato,6.9,23972,0.98,66,Shield Max
+WKR-00206,Anita Joshi,+919949128485,MUM-BDR,Mumbai,Bandra,Swiggy,6.5,19618,0.853,60,Shield Lite
+WKR-00207,Meena Reddy,+918139824878,PUN-KTH,Pune,Kothrud,Both,6.7,17373,0.542,51,Shield Core
+WKR-00208,Ramesh Gupta,+919769885965,HYD-HIB,Hyderabad,HITEC City,Swiggy,8.1,22279,0.777,68,Shield Core
+WKR-00209,Pooja Pandey,+919608792260,PUN-KTH,Pune,Kothrud,Zomato,12.7,13322,0.88,69,Shield Lite
+WKR-00210,Vijay Patel,+918812933034,BLR-KRM,Bengaluru,Koramangala,Zomato,9.9,15412,0.659,55,Shield Lite
+WKR-00211,Ramesh Reddy,+917501023334,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,6.4,15727,0.49,27,Shield Lite
+WKR-00212,Mohan Yadav,+918255839467,MUM-AND,Mumbai,Andheri,Zomato,8.2,12396,0.943,63,Shield Lite
+WKR-00213,Rajesh Singh,+917252079429,HYD-HIB,Hyderabad,HITEC City,Swiggy,13.4,12970,0.716,41,Shield Max
+WKR-00214,Deepak Yadav,+918114174650,CHN-T-NAG,Chennai,T. Nagar,Swiggy,11.1,15138,0.745,96,Shield Lite
+WKR-00215,Kiran Yadav,+919512186334,MUM-AND,Mumbai,Andheri,Zomato,7.1,17334,0.434,48,Shield Core
+WKR-00216,Mahesh Nair,+918892194533,BLR-WHT,Bengaluru,Whitefield,Swiggy,9.7,22391,0.645,55,Shield Max
+WKR-00217,Rahul Thakur,+918587483486,DEL-CP,Delhi NCR,Connaught Place,Zomato,7.1,20984,0.622,46,Shield Core
+WKR-00218,Sunita Chauhan,+918623010494,DEL-CP,Delhi NCR,Connaught Place,Zomato,12.8,19631,0.88,96,Shield Max
+WKR-00219,Lakshmi Pandey,+918100953686,HYD-HIB,Hyderabad,HITEC City,Swiggy,8.3,13723,0.476,51,Shield Lite
+WKR-00220,Vijay Patel,+918920545430,BLR-WHT,Bengaluru,Whitefield,Both,6.1,26113,0.819,52,Shield Core
+WKR-00221,Ramesh Patel,+917247918930,MUM-BDR,Mumbai,Bandra,Swiggy,7.9,23555,0.852,15,Shield Core
+WKR-00222,Dinesh Das,+919318647320,PUN-KTH,Pune,Kothrud,Both,8.4,26577,0.427,82,Shield Core
+WKR-00223,Rahul Reddy,+918934510454,BLR-WHT,Bengaluru,Whitefield,Both,9.7,24685,0.555,26,Shield Core
+WKR-00224,Mahesh Nair,+917535874478,MUM-AND,Mumbai,Andheri,Zomato,8.0,15554,0.969,43,Shield Max
+WKR-00225,Geeta Thakur,+918970899521,BLR-INR,Bengaluru,Indiranagar,Zomato,13.9,13207,0.886,22,Shield Core
+WKR-00226,Ravi Singh,+918549386315,MUM-AND,Mumbai,Andheri,Zomato,13.8,23485,0.467,48,Shield Core
+WKR-00227,Arun Gupta,+919877676808,BLR-KRM,Bengaluru,Koramangala,Zomato,8.7,25605,0.913,97,Shield Max
+WKR-00228,Anita Pandey,+918066775744,BLR-WHT,Bengaluru,Whitefield,Swiggy,6.4,17249,0.336,56,Shield Lite
+WKR-00229,Dinesh Patel,+918183918543,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,6.1,20724,0.533,90,Shield Lite
+WKR-00230,Ramesh Thakur,+918264136618,DEL-GGN,Delhi NCR,Gurgaon,Zomato,6.7,23066,0.844,53,Shield Core
+WKR-00231,Meena Pandey,+917681070760,MUM-DRV,Mumbai,Dharavi,Swiggy,7.7,27983,0.974,97,Shield Max
+WKR-00232,Geeta Chauhan,+919429730092,DEL-CP,Delhi NCR,Connaught Place,Swiggy,9.2,17737,0.924,98,Shield Max
+WKR-00233,Pooja Thakur,+917352680260,MUM-AND,Mumbai,Andheri,Swiggy,11.6,14264,0.824,60,Shield Lite
+WKR-00234,Amit Joshi,+917374018796,HYD-HIB,Hyderabad,HITEC City,Both,10.9,25297,0.528,38,Shield Max
+WKR-00235,Ravi Joshi,+918780363974,BLR-KRM,Bengaluru,Koramangala,Zomato,10.0,26349,0.556,57,Shield Lite
+WKR-00236,Lakshmi Pandey,+918810237497,MUM-AND,Mumbai,Andheri,Both,10.4,23149,0.843,86,Shield Lite
+WKR-00237,Mohan Das,+918914656222,MUM-AND,Mumbai,Andheri,Swiggy,7.0,13260,0.876,64,Shield Lite
+WKR-00238,Pooja Kumar,+918706338051,HYD-HIB,Hyderabad,HITEC City,Swiggy,7.7,12937,0.938,20,Shield Lite
+WKR-00239,Geeta Sharma,+919463483811,CHN-T-NAG,Chennai,T. Nagar,Both,11.7,22612,0.847,81,Shield Core
+WKR-00240,Priya Patel,+919340997983,DEL-CP,Delhi NCR,Connaught Place,Swiggy,13.6,26935,0.982,29,Shield Core
+WKR-00241,Ravi Gupta,+918023782296,MUM-DRV,Mumbai,Dharavi,Swiggy,7.2,17261,0.454,11,Shield Lite
+WKR-00242,Arun Patel,+919857212604,HYD-HIB,Hyderabad,HITEC City,Swiggy,6.4,16355,0.979,59,Shield Core
+WKR-00243,Priya Reddy,+919766389869,MUM-DRV,Mumbai,Dharavi,Zomato,6.5,15604,0.872,63,Shield Core
+WKR-00244,Arjun Yadav,+918089511759,DEL-GGN,Delhi NCR,Gurgaon,Both,7.7,26507,0.764,103,Shield Lite
+WKR-00245,Vijay Verma,+917491995304,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,11.9,21607,0.652,68,Shield Max
+WKR-00246,Rahul Joshi,+919263922181,BLR-INR,Bengaluru,Indiranagar,Both,13.9,14748,0.855,25,Shield Core
+WKR-00247,Arun Chauhan,+917599752409,HYD-HIB,Hyderabad,HITEC City,Zomato,11.8,21923,0.405,46,Shield Max
+WKR-00248,Sunita Reddy,+919764651048,BLR-KRM,Bengaluru,Koramangala,Both,8.8,26431,0.6,6,Shield Max
+WKR-00249,Amit Mishra,+919204421772,MUM-AND,Mumbai,Andheri,Zomato,13.6,19446,0.679,79,Shield Max
+WKR-00250,Mohan Thakur,+919691287690,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,12.1,15247,0.96,26,Shield Max
+WKR-00251,Arjun Pillai,+917705847059,HYD-HIB,Hyderabad,HITEC City,Swiggy,9.7,13535,0.932,54,Shield Core
+WKR-00252,Neha Yadav,+918997483416,BLR-WHT,Bengaluru,Whitefield,Zomato,10.7,14980,0.831,52,Shield Core
+WKR-00253,Suresh Singh,+918448752651,PUN-KTH,Pune,Kothrud,Zomato,13.2,21234,0.822,14,Shield Max
+WKR-00254,Meena Patel,+918085673777,CHN-T-NAG,Chennai,T. Nagar,Swiggy,8.2,24268,0.375,12,Shield Core
+WKR-00255,Anita Das,+917526388566,MUM-AND,Mumbai,Andheri,Zomato,9.1,25417,0.537,9,Shield Core
+WKR-00256,Anita Das,+917942923121,MUM-AND,Mumbai,Andheri,Both,12.2,27966,0.995,84,Shield Core
+WKR-00257,Lakshmi Pandey,+918701411105,BLR-WHT,Bengaluru,Whitefield,Zomato,11.2,23694,0.695,44,Shield Core
+WKR-00258,Sanjay Verma,+919413829772,BLR-WHT,Bengaluru,Whitefield,Swiggy,7.0,21915,0.539,24,Shield Core
+WKR-00259,Mahesh Chauhan,+919084095982,DEL-GGN,Delhi NCR,Gurgaon,Both,7.7,26626,0.813,30,Shield Core
+WKR-00260,Lakshmi Chauhan,+917934582224,MUM-DRV,Mumbai,Dharavi,Swiggy,7.8,22862,0.661,12,Shield Max
+WKR-00261,Kavita Pillai,+918517615299,BLR-WHT,Bengaluru,Whitefield,Both,8.0,19056,0.875,55,Shield Lite
+WKR-00262,Kavita Joshi,+919619845609,MUM-DRV,Mumbai,Dharavi,Swiggy,7.8,22067,0.534,72,Shield Core
+WKR-00263,Dinesh Patel,+918549521664,BLR-KRM,Bengaluru,Koramangala,Zomato,11.0,23385,0.751,52,Shield Lite
+WKR-00264,Neha Pandey,+917928941821,DEL-CP,Delhi NCR,Connaught Place,Zomato,11.1,15748,0.369,12,Shield Max
+WKR-00265,Arun Thakur,+917402630414,DEL-GGN,Delhi NCR,Gurgaon,Both,8.1,21085,0.679,71,Shield Max
+WKR-00266,Pooja Chauhan,+917289992984,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,7.7,17447,0.761,102,Shield Max
+WKR-00267,Neha Joshi,+919782541861,PUN-KTH,Pune,Kothrud,Zomato,7.9,23927,0.754,48,Shield Max
+WKR-00268,Kiran Sharma,+917978910599,BLR-WHT,Bengaluru,Whitefield,Zomato,11.0,19385,0.784,66,Shield Lite
+WKR-00269,Geeta Joshi,+918634431757,MUM-DRV,Mumbai,Dharavi,Zomato,9.9,20468,0.385,78,Shield Core
+WKR-00270,Pooja Mishra,+918711063168,BLR-KRM,Bengaluru,Koramangala,Both,9.9,26060,0.814,31,Shield Max
+WKR-00271,Deepak Pillai,+918755769890,BLR-INR,Bengaluru,Indiranagar,Swiggy,8.1,15827,0.881,87,Shield Core
+WKR-00272,Sanjay Pandey,+918455142128,MUM-DRV,Mumbai,Dharavi,Zomato,10.9,22521,0.732,62,Shield Max
+WKR-00273,Geeta Joshi,+919520362301,DEL-GGN,Delhi NCR,Gurgaon,Zomato,13.4,26499,0.721,61,Shield Core
+WKR-00274,Suresh Kumar,+917181939138,PUN-KTH,Pune,Kothrud,Swiggy,10.9,23655,0.346,94,Shield Core
+WKR-00275,Kiran Sharma,+919539061255,DEL-CP,Delhi NCR,Connaught Place,Zomato,6.5,24080,0.984,33,Shield Max
+WKR-00276,Ramesh Patel,+919000220014,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,10.5,22157,0.516,50,Shield Lite
+WKR-00277,Neha Joshi,+917190855057,BLR-WHT,Bengaluru,Whitefield,Swiggy,8.5,16281,0.388,70,Shield Lite
+WKR-00278,Geeta Nair,+919858146023,HYD-HIB,Hyderabad,HITEC City,Swiggy,11.6,26840,0.438,65,Shield Max
+WKR-00279,Ramesh Pandey,+919081685674,DEL-CP,Delhi NCR,Connaught Place,Both,8.6,16167,0.608,70,Shield Core
+WKR-00280,Meena Pillai,+917496970290,MUM-AND,Mumbai,Andheri,Swiggy,13.8,24334,0.786,96,Shield Max
+WKR-00281,Kiran Kumar,+919556396351,HYD-HIB,Hyderabad,HITEC City,Both,12.8,23985,0.572,96,Shield Core
+WKR-00282,Mahesh Das,+918933553132,MUM-AND,Mumbai,Andheri,Zomato,13.6,12436,0.985,75,Shield Core
+WKR-00283,Arjun Pillai,+919746466442,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,13.0,26052,0.826,37,Shield Lite
+WKR-00284,Vijay Chauhan,+919648651250,PUN-KTH,Pune,Kothrud,Zomato,8.4,25050,0.99,41,Shield Core
+WKR-00285,Neha Chauhan,+918441817342,MUM-AND,Mumbai,Andheri,Zomato,6.8,26936,0.911,30,Shield Lite
+WKR-00286,Mahesh Thakur,+918201497876,MUM-DRV,Mumbai,Dharavi,Swiggy,7.6,26493,0.906,65,Shield Lite
+WKR-00287,Meena Patel,+918315991851,BLR-INR,Bengaluru,Indiranagar,Both,9.3,27505,0.463,15,Shield Core
+WKR-00288,Sanjay Reddy,+917684996833,BLR-INR,Bengaluru,Indiranagar,Both,11.3,26334,0.575,96,Shield Core
+WKR-00289,Anita Joshi,+919944088248,BLR-KRM,Bengaluru,Koramangala,Swiggy,9.8,21882,0.526,91,Shield Lite
+WKR-00290,Kavita Nair,+919161188959,DEL-CP,Delhi NCR,Connaught Place,Swiggy,8.6,17692,0.788,36,Shield Lite
+WKR-00291,Mahesh Verma,+918646892909,MUM-BDR,Mumbai,Bandra,Swiggy,6.2,18091,0.444,36,Shield Core
+WKR-00292,Rahul Patel,+917680280941,DEL-GGN,Delhi NCR,Gurgaon,Zomato,12.2,19697,0.752,96,Shield Core
+WKR-00293,Rahul Thakur,+917800467005,DEL-CP,Delhi NCR,Connaught Place,Swiggy,13.2,22640,0.792,37,Shield Max
+WKR-00294,Amit Pandey,+919414426982,MUM-BDR,Mumbai,Bandra,Swiggy,8.0,25993,0.506,40,Shield Lite
+WKR-00295,Pooja Joshi,+919469451762,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,11.7,14059,0.642,83,Shield Core
+WKR-00296,Neha Sharma,+917845863578,BLR-INR,Bengaluru,Indiranagar,Both,6.5,20183,0.433,71,Shield Lite
+WKR-00297,Mohan Kumar,+918444691757,BLR-KRM,Bengaluru,Koramangala,Swiggy,12.9,16411,0.796,12,Shield Core
+WKR-00298,Neha Pandey,+918598364547,BLR-INR,Bengaluru,Indiranagar,Both,11.0,19709,0.443,81,Shield Lite
+WKR-00299,Arjun Pillai,+917606659647,CHN-T-NAG,Chennai,T. Nagar,Swiggy,6.0,20857,0.335,9,Shield Lite
+WKR-00300,Ganesh Nair,+917075511419,MUM-DRV,Mumbai,Dharavi,Both,12.5,27072,0.534,35,Shield Core
+WKR-00301,Sunita Das,+917321581250,BLR-INR,Bengaluru,Indiranagar,Zomato,11.4,23971,0.512,99,Shield Lite
+WKR-00302,Rahul Yadav,+919396079581,MUM-AND,Mumbai,Andheri,Both,7.3,13111,0.96,72,Shield Max
+WKR-00303,Priya Nair,+918515385259,PUN-KTH,Pune,Kothrud,Zomato,11.0,12246,0.681,71,Shield Core
+WKR-00304,Arjun Singh,+918594659718,CHN-T-NAG,Chennai,T. Nagar,Zomato,8.3,19716,0.41,49,Shield Core
+WKR-00305,Arun Chauhan,+917921021570,HYD-HIB,Hyderabad,HITEC City,Swiggy,11.3,26687,0.946,11,Shield Core
+WKR-00306,Ravi Nair,+918350715685,BLR-INR,Bengaluru,Indiranagar,Zomato,6.6,16784,0.912,42,Shield Core
+WKR-00307,Anita Chauhan,+919618727248,PUN-KTH,Pune,Kothrud,Both,8.9,18121,0.86,69,Shield Lite
+WKR-00308,Amit Thakur,+919702466881,BLR-WHT,Bengaluru,Whitefield,Swiggy,11.4,17773,0.786,19,Shield Core
+WKR-00309,Kavita Mishra,+917151149555,BLR-KRM,Bengaluru,Koramangala,Zomato,11.8,13356,0.819,1,Shield Core
+WKR-00310,Ramesh Mishra,+918198936334,BLR-WHT,Bengaluru,Whitefield,Zomato,9.0,12195,0.859,30,Shield Core
+WKR-00311,Dinesh Yadav,+919450527921,BLR-KRM,Bengaluru,Koramangala,Zomato,8.7,19526,0.989,79,Shield Core
+WKR-00312,Amit Sharma,+919290565008,BLR-INR,Bengaluru,Indiranagar,Zomato,7.4,17524,0.943,51,Shield Core
+WKR-00313,Ramesh Singh,+917716565017,DEL-CP,Delhi NCR,Connaught Place,Both,7.3,27323,0.655,60,Shield Core
+WKR-00314,Pooja Pandey,+918886234650,CHN-T-NAG,Chennai,T. Nagar,Swiggy,7.0,21210,0.546,8,Shield Lite
+WKR-00315,Pooja Kumar,+918135097691,MUM-AND,Mumbai,Andheri,Zomato,8.9,14914,0.648,69,Shield Core
+WKR-00316,Rahul Das,+919864223417,BLR-WHT,Bengaluru,Whitefield,Zomato,11.7,13363,0.682,7,Shield Max
+WKR-00317,Rahul Nair,+919668114743,DEL-CP,Delhi NCR,Connaught Place,Zomato,6.7,15093,0.751,29,Shield Core
+WKR-00318,Mohan Thakur,+917076060709,MUM-DRV,Mumbai,Dharavi,Zomato,11.4,21411,0.992,70,Shield Core
+WKR-00319,Sunita Pandey,+918233564194,BLR-WHT,Bengaluru,Whitefield,Swiggy,6.1,19008,0.407,20,Shield Max
+WKR-00320,Geeta Yadav,+917326586016,CHN-T-NAG,Chennai,T. Nagar,Swiggy,7.3,19100,0.649,51,Shield Core
+WKR-00321,Geeta Nair,+917811057408,PUN-KTH,Pune,Kothrud,Swiggy,11.0,21452,0.62,74,Shield Core
+WKR-00322,Deepak Thakur,+919635192466,DEL-GGN,Delhi NCR,Gurgaon,Both,10.4,20938,0.98,33,Shield Core
+WKR-00323,Meena Nair,+918350482041,BLR-KRM,Bengaluru,Koramangala,Both,10.5,23725,0.366,4,Shield Lite
+WKR-00324,Vijay Thakur,+918959589486,MUM-BDR,Mumbai,Bandra,Swiggy,13.4,20161,0.342,12,Shield Max
+WKR-00325,Dinesh Gupta,+918533471596,MUM-AND,Mumbai,Andheri,Zomato,11.8,23690,0.561,35,Shield Core
+WKR-00326,Anita Yadav,+918313499639,PUN-KTH,Pune,Kothrud,Zomato,6.6,18728,0.866,48,Shield Lite
+WKR-00327,Deepak Yadav,+919764369085,BLR-INR,Bengaluru,Indiranagar,Swiggy,9.1,22366,0.863,50,Shield Core
+WKR-00328,Mahesh Joshi,+917952257060,MUM-BDR,Mumbai,Bandra,Swiggy,7.8,23228,0.755,49,Shield Core
+WKR-00329,Dinesh Yadav,+919721088122,HYD-HIB,Hyderabad,HITEC City,Swiggy,9.0,20713,0.505,14,Shield Max
+WKR-00330,Anita Sharma,+919273370543,CHN-T-NAG,Chennai,T. Nagar,Swiggy,7.8,18097,0.65,49,Shield Lite
+WKR-00331,Priya Singh,+919259571584,BLR-INR,Bengaluru,Indiranagar,Zomato,13.1,21810,0.404,42,Shield Lite
+WKR-00332,Kavita Yadav,+917753010091,BLR-WHT,Bengaluru,Whitefield,Swiggy,10.8,27024,0.326,71,Shield Core
+WKR-00333,Dinesh Singh,+917115363368,MUM-DRV,Mumbai,Dharavi,Zomato,8.4,23208,0.422,93,Shield Max
+WKR-00334,Sanjay Gupta,+919528439838,HYD-HIB,Hyderabad,HITEC City,Zomato,7.9,27101,0.788,92,Shield Core
+WKR-00335,Pooja Chauhan,+917019948857,MUM-BDR,Mumbai,Bandra,Zomato,7.4,26799,0.788,27,Shield Core
+WKR-00336,Suresh Kumar,+919886643606,MUM-DRV,Mumbai,Dharavi,Both,7.8,23278,0.475,86,Shield Lite
+WKR-00337,Anita Thakur,+919015031933,DEL-NOI,Delhi NCR,Noida Sec 18,Both,6.7,20540,0.793,68,Shield Core
+WKR-00338,Pooja Nair,+917117114227,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,8.4,15026,0.605,50,Shield Core
+WKR-00339,Amit Das,+917122093469,MUM-AND,Mumbai,Andheri,Swiggy,10.6,26214,0.754,62,Shield Core
+WKR-00340,Kavita Singh,+918021347433,DEL-GGN,Delhi NCR,Gurgaon,Both,9.7,25555,0.934,90,Shield Core
+WKR-00341,Geeta Pandey,+917024739840,BLR-INR,Bengaluru,Indiranagar,Zomato,12.8,17911,0.806,45,Shield Max
+WKR-00342,Rajesh Das,+918780249909,BLR-KRM,Bengaluru,Koramangala,Both,11.1,14563,0.841,4,Shield Core
+WKR-00343,Vijay Kumar,+919111495699,HYD-HIB,Hyderabad,HITEC City,Swiggy,11.6,12474,0.682,16,Shield Core
+WKR-00344,Amit Pandey,+917918124143,DEL-NOI,Delhi NCR,Noida Sec 18,Both,12.5,20480,0.698,41,Shield Max
+WKR-00345,Ganesh Pandey,+917387831065,MUM-AND,Mumbai,Andheri,Zomato,9.9,22315,0.828,30,Shield Core
+WKR-00346,Suresh Nair,+917191182264,PUN-KTH,Pune,Kothrud,Both,12.1,17740,0.675,92,Shield Lite
+WKR-00347,Rajesh Pillai,+918220899309,BLR-WHT,Bengaluru,Whitefield,Both,13.2,15411,0.579,8,Shield Lite
+WKR-00348,Amit Kumar,+917011574571,MUM-DRV,Mumbai,Dharavi,Zomato,6.1,20204,0.995,4,Shield Core
+WKR-00349,Neha Gupta,+918546244528,BLR-INR,Bengaluru,Indiranagar,Both,12.8,12123,0.466,54,Shield Core
+WKR-00350,Deepak Thakur,+917801468181,PUN-KTH,Pune,Kothrud,Swiggy,9.0,19388,0.993,36,Shield Core
+WKR-00351,Ramesh Das,+918026757829,BLR-KRM,Bengaluru,Koramangala,Both,10.1,23628,0.538,61,Shield Core
+WKR-00352,Kavita Gupta,+919340122218,BLR-KRM,Bengaluru,Koramangala,Swiggy,8.8,26011,0.498,59,Shield Core
+WKR-00353,Ramesh Singh,+919433580130,PUN-KTH,Pune,Kothrud,Swiggy,9.0,12938,0.86,96,Shield Max
+WKR-00354,Rahul Chauhan,+918004328745,HYD-HIB,Hyderabad,HITEC City,Swiggy,13.1,19897,0.425,12,Shield Lite
+WKR-00355,Neha Pandey,+919709542915,DEL-CP,Delhi NCR,Connaught Place,Zomato,13.2,13204,0.929,19,Shield Lite
+WKR-00356,Deepak Gupta,+918844067863,BLR-INR,Bengaluru,Indiranagar,Both,8.7,15537,0.543,49,Shield Core
+WKR-00357,Lakshmi Gupta,+917512777194,BLR-KRM,Bengaluru,Koramangala,Zomato,13.9,24289,0.598,74,Shield Core
+WKR-00358,Amit Reddy,+917985485503,MUM-AND,Mumbai,Andheri,Zomato,6.0,17718,0.767,101,Shield Core
+WKR-00359,Arjun Patel,+918445334646,CHN-T-NAG,Chennai,T. Nagar,Zomato,8.0,13987,0.427,21,Shield Max
+WKR-00360,Arun Chauhan,+917228745562,DEL-CP,Delhi NCR,Connaught Place,Zomato,11.2,17254,0.496,69,Shield Lite
+WKR-00361,Ganesh Sharma,+918972990233,BLR-WHT,Bengaluru,Whitefield,Swiggy,11.8,26769,0.386,73,Shield Lite
+WKR-00362,Arjun Mishra,+917734348057,DEL-CP,Delhi NCR,Connaught Place,Swiggy,6.7,26389,0.514,78,Shield Lite
+WKR-00363,Rahul Mishra,+918539622381,PUN-KTH,Pune,Kothrud,Both,11.3,15027,0.743,101,Shield Core
+WKR-00364,Kiran Sharma,+917243360669,HYD-HIB,Hyderabad,HITEC City,Swiggy,11.5,27316,0.888,52,Shield Max
+WKR-00365,Anita Yadav,+917707812468,MUM-AND,Mumbai,Andheri,Swiggy,9.4,22698,0.454,81,Shield Lite
+WKR-00366,Vijay Reddy,+917078062408,DEL-GGN,Delhi NCR,Gurgaon,Zomato,12.6,17657,0.531,53,Shield Core
+WKR-00367,Rahul Patel,+917381434837,CHN-T-NAG,Chennai,T. Nagar,Zomato,13.6,14291,0.805,6,Shield Core
+WKR-00368,Neha Patel,+918627443170,MUM-AND,Mumbai,Andheri,Swiggy,13.4,17807,0.999,66,Shield Core
+WKR-00369,Kavita Das,+917525732693,BLR-KRM,Bengaluru,Koramangala,Zomato,6.6,14788,0.564,69,Shield Max
+WKR-00370,Amit Reddy,+919826610934,BLR-WHT,Bengaluru,Whitefield,Swiggy,9.3,14309,0.949,38,Shield Core
+WKR-00371,Rajesh Nair,+919428552147,BLR-INR,Bengaluru,Indiranagar,Zomato,7.2,15413,0.937,72,Shield Core
+WKR-00372,Ramesh Verma,+918787694688,MUM-BDR,Mumbai,Bandra,Zomato,11.6,15181,0.564,25,Shield Max
+WKR-00373,Arun Singh,+917314141502,BLR-KRM,Bengaluru,Koramangala,Zomato,8.6,26989,0.918,67,Shield Max
+WKR-00374,Ramesh Reddy,+918836425114,CHN-T-NAG,Chennai,T. Nagar,Both,13.7,24981,0.959,6,Shield Max
+WKR-00375,Neha Reddy,+917668048628,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,12.9,17827,0.435,56,Shield Core
+WKR-00376,Ganesh Verma,+919294251458,PUN-KTH,Pune,Kothrud,Swiggy,12.3,15994,0.372,98,Shield Core
+WKR-00377,Sunita Pillai,+919214142307,MUM-AND,Mumbai,Andheri,Both,8.5,18461,0.688,75,Shield Lite
+WKR-00378,Mohan Reddy,+917594071743,MUM-DRV,Mumbai,Dharavi,Zomato,14.0,26923,0.407,68,Shield Lite
+WKR-00379,Rajesh Joshi,+919421570444,DEL-CP,Delhi NCR,Connaught Place,Zomato,7.7,24153,0.39,45,Shield Core
+WKR-00380,Ramesh Nair,+918171773898,BLR-KRM,Bengaluru,Koramangala,Swiggy,11.1,20610,0.901,65,Shield Core
+WKR-00381,Rahul Thakur,+919797841263,BLR-WHT,Bengaluru,Whitefield,Zomato,7.2,22399,0.382,60,Shield Max
+WKR-00382,Rajesh Singh,+917648244979,PUN-KTH,Pune,Kothrud,Zomato,12.2,19773,0.518,39,Shield Core
+WKR-00383,Vijay Pandey,+919878038011,CHN-T-NAG,Chennai,T. Nagar,Zomato,9.4,16871,0.691,48,Shield Lite
+WKR-00384,Ravi Yadav,+917540947632,MUM-BDR,Mumbai,Bandra,Swiggy,11.7,21523,0.966,39,Shield Core
+WKR-00385,Arjun Patel,+917702872066,BLR-WHT,Bengaluru,Whitefield,Swiggy,13.4,27769,0.484,53,Shield Lite
+WKR-00386,Mohan Sharma,+917723494277,MUM-AND,Mumbai,Andheri,Zomato,10.1,13840,0.519,4,Shield Lite
+WKR-00387,Kiran Patel,+917384385817,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,11.5,22790,0.613,62,Shield Lite
+WKR-00388,Suresh Mishra,+919151512962,BLR-WHT,Bengaluru,Whitefield,Zomato,12.8,27675,0.436,39,Shield Core
+WKR-00389,Vijay Chauhan,+917207337055,DEL-CP,Delhi NCR,Connaught Place,Swiggy,13.8,13376,0.778,50,Shield Lite
+WKR-00390,Lakshmi Nair,+917120173005,MUM-AND,Mumbai,Andheri,Both,7.7,24083,0.786,53,Shield Core
+WKR-00391,Suresh Patel,+918963971600,DEL-CP,Delhi NCR,Connaught Place,Zomato,8.6,27443,0.999,102,Shield Lite
+WKR-00392,Neha Thakur,+919623389993,HYD-HIB,Hyderabad,HITEC City,Swiggy,9.7,18420,0.895,23,Shield Max
+WKR-00393,Anita Chauhan,+919260429200,DEL-NOI,Delhi NCR,Noida Sec 18,Swiggy,10.2,25448,0.432,38,Shield Lite
+WKR-00394,Neha Nair,+918738415956,BLR-WHT,Bengaluru,Whitefield,Both,11.9,24084,0.49,70,Shield Lite
+WKR-00395,Sunita Chauhan,+918907757938,MUM-BDR,Mumbai,Bandra,Zomato,10.6,23701,0.476,52,Shield Core
+WKR-00396,Pooja Thakur,+919617823957,BLR-WHT,Bengaluru,Whitefield,Both,12.4,17336,0.564,60,Shield Core
+WKR-00397,Vijay Reddy,+918517553029,DEL-GGN,Delhi NCR,Gurgaon,Zomato,9.1,26733,0.821,71,Shield Core
+WKR-00398,Sunita Pandey,+918722690844,DEL-CP,Delhi NCR,Connaught Place,Zomato,12.3,22619,0.695,34,Shield Core
+WKR-00399,Rahul Yadav,+919226215123,MUM-BDR,Mumbai,Bandra,Zomato,13.6,24733,0.959,28,Shield Lite
+WKR-00400,Amit Gupta,+919086867437,HYD-HIB,Hyderabad,HITEC City,Swiggy,11.9,12947,0.833,58,Shield Lite
+WKR-00401,Rahul Gupta,+917542577203,BLR-WHT,Bengaluru,Whitefield,Swiggy,10.1,20216,0.464,17,Shield Max
+WKR-00402,Arun Nair,+918097047574,DEL-GGN,Delhi NCR,Gurgaon,Zomato,13.0,17476,0.915,16,Shield Lite
+WKR-00403,Arjun Thakur,+917075362001,DEL-GGN,Delhi NCR,Gurgaon,Zomato,10.9,23608,0.519,20,Shield Lite
+WKR-00404,Sunita Thakur,+917292288844,PUN-KTH,Pune,Kothrud,Swiggy,10.3,22599,0.628,16,Shield Core
+WKR-00405,Priya Pandey,+917087923007,CHN-T-NAG,Chennai,T. Nagar,Both,10.0,26923,0.745,98,Shield Core
+WKR-00406,Kiran Verma,+919997631347,MUM-DRV,Mumbai,Dharavi,Zomato,8.2,27302,0.364,40,Shield Core
+WKR-00407,Rahul Kumar,+917699486824,BLR-KRM,Bengaluru,Koramangala,Swiggy,12.2,22844,0.437,38,Shield Core
+WKR-00408,Vijay Patel,+918448623079,DEL-CP,Delhi NCR,Connaught Place,Zomato,11.3,20292,0.433,102,Shield Core
+WKR-00409,Meena Verma,+918729876082,BLR-INR,Bengaluru,Indiranagar,Swiggy,11.8,20924,0.396,96,Shield Lite
+WKR-00410,Pooja Gupta,+918559492246,BLR-WHT,Bengaluru,Whitefield,Swiggy,9.5,19657,0.454,44,Shield Max
+WKR-00411,Ramesh Thakur,+917295057366,MUM-BDR,Mumbai,Bandra,Zomato,12.9,27357,0.854,89,Shield Lite
+WKR-00412,Neha Pillai,+918519655290,BLR-KRM,Bengaluru,Koramangala,Both,8.8,24552,0.445,71,Shield Lite
+WKR-00413,Lakshmi Joshi,+917254770877,MUM-BDR,Mumbai,Bandra,Both,10.0,25156,0.925,75,Shield Core
+WKR-00414,Arun Patel,+917154970527,MUM-AND,Mumbai,Andheri,Swiggy,12.2,27258,0.347,54,Shield Max
+WKR-00415,Sunita Thakur,+917199754502,DEL-CP,Delhi NCR,Connaught Place,Swiggy,13.5,27929,0.697,34,Shield Core
+WKR-00416,Vijay Sharma,+918165618883,MUM-DRV,Mumbai,Dharavi,Both,8.9,19752,0.839,13,Shield Lite
+WKR-00417,Pooja Verma,+918459751076,MUM-BDR,Mumbai,Bandra,Zomato,8.0,13538,0.865,74,Shield Lite
+WKR-00418,Ravi Singh,+919331313720,MUM-BDR,Mumbai,Bandra,Swiggy,6.7,16717,0.682,38,Shield Core
+WKR-00419,Sunita Patel,+918922518495,MUM-DRV,Mumbai,Dharavi,Zomato,6.3,19567,0.534,39,Shield Core
+WKR-00420,Dinesh Nair,+918223122381,MUM-AND,Mumbai,Andheri,Both,11.9,24382,0.379,49,Shield Core
+WKR-00421,Vijay Pillai,+917060291092,MUM-AND,Mumbai,Andheri,Zomato,9.5,19719,1.0,87,Shield Lite
+WKR-00422,Priya Gupta,+917740487732,CHN-T-NAG,Chennai,T. Nagar,Swiggy,7.7,27001,0.927,11,Shield Core
+WKR-00423,Priya Joshi,+918952117919,CHN-T-NAG,Chennai,T. Nagar,Zomato,7.6,19954,0.807,50,Shield Core
+WKR-00424,Priya Pillai,+919878773594,BLR-KRM,Bengaluru,Koramangala,Zomato,13.2,14787,0.82,25,Shield Core
+WKR-00425,Arun Yadav,+918623021818,BLR-WHT,Bengaluru,Whitefield,Swiggy,11.3,13961,0.331,77,Shield Core
+WKR-00426,Arjun Thakur,+918858224184,DEL-CP,Delhi NCR,Connaught Place,Zomato,9.7,24335,0.821,84,Shield Core
+WKR-00427,Arjun Sharma,+917436821242,BLR-INR,Bengaluru,Indiranagar,Swiggy,8.6,18917,0.934,25,Shield Lite
+WKR-00428,Vijay Pandey,+919120070356,CHN-T-NAG,Chennai,T. Nagar,Zomato,7.3,14861,0.479,35,Shield Lite
+WKR-00429,Neha Pandey,+918984112664,PUN-KTH,Pune,Kothrud,Swiggy,7.0,14339,0.568,91,Shield Core
+WKR-00430,Amit Joshi,+918094594921,CHN-T-NAG,Chennai,T. Nagar,Both,12.3,19791,0.509,14,Shield Lite
+WKR-00431,Pooja Pillai,+918355364962,CHN-T-NAG,Chennai,T. Nagar,Swiggy,6.1,22507,0.834,42,Shield Max
+WKR-00432,Meena Patel,+919253255451,CHN-T-NAG,Chennai,T. Nagar,Zomato,11.9,26196,0.517,28,Shield Core
+WKR-00433,Meena Patel,+919443252186,CHN-T-NAG,Chennai,T. Nagar,Swiggy,13.9,17995,0.403,27,Shield Core
+WKR-00434,Mahesh Thakur,+917494459651,PUN-KTH,Pune,Kothrud,Zomato,9.8,27737,0.672,15,Shield Core
+WKR-00435,Ravi Patel,+917615665250,DEL-NOI,Delhi NCR,Noida Sec 18,Swiggy,10.9,17531,0.927,100,Shield Max
+WKR-00436,Sanjay Joshi,+918258976305,DEL-CP,Delhi NCR,Connaught Place,Swiggy,6.9,27249,0.949,68,Shield Lite
+WKR-00437,Vijay Mishra,+918992847457,MUM-DRV,Mumbai,Dharavi,Swiggy,13.8,27677,0.86,81,Shield Core
+WKR-00438,Neha Pillai,+919406588853,HYD-HIB,Hyderabad,HITEC City,Both,8.2,26989,0.47,51,Shield Lite
+WKR-00439,Arjun Yadav,+918311917943,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,11.5,22134,0.494,45,Shield Max
+WKR-00440,Dinesh Reddy,+917110321466,MUM-BDR,Mumbai,Bandra,Both,9.6,20399,0.548,84,Shield Core
+WKR-00441,Anita Mishra,+918476786447,MUM-DRV,Mumbai,Dharavi,Swiggy,13.7,27717,0.64,77,Shield Core
+WKR-00442,Sanjay Reddy,+917629760801,BLR-INR,Bengaluru,Indiranagar,Zomato,9.7,16109,0.492,47,Shield Lite
+WKR-00443,Deepak Patel,+917757812529,CHN-T-NAG,Chennai,T. Nagar,Swiggy,13.3,25638,0.872,40,Shield Core
+WKR-00444,Pooja Verma,+919144834602,MUM-AND,Mumbai,Andheri,Swiggy,7.4,27328,0.58,26,Shield Lite
+WKR-00445,Neha Kumar,+919015543309,HYD-HIB,Hyderabad,HITEC City,Zomato,13.0,23224,0.754,7,Shield Lite
+WKR-00446,Amit Kumar,+918482327800,MUM-DRV,Mumbai,Dharavi,Zomato,8.0,21060,0.619,59,Shield Lite
+WKR-00447,Amit Sharma,+917108366214,DEL-CP,Delhi NCR,Connaught Place,Zomato,11.3,16101,0.311,24,Shield Lite
+WKR-00448,Ravi Reddy,+917124957916,DEL-GGN,Delhi NCR,Gurgaon,Swiggy,11.6,23781,0.976,31,Shield Core
+WKR-00449,Sunita Mishra,+918012535779,HYD-HIB,Hyderabad,HITEC City,Zomato,6.4,13676,0.939,36,Shield Lite
+WKR-00450,Meena Pillai,+918557620359,BLR-KRM,Bengaluru,Koramangala,Both,6.4,16340,0.468,103,Shield Lite
+WKR-00451,Kiran Reddy,+918460245718,MUM-BDR,Mumbai,Bandra,Swiggy,6.7,17945,0.301,37,Shield Core
+WKR-00452,Mohan Pillai,+919758648371,BLR-INR,Bengaluru,Indiranagar,Both,12.4,26936,0.338,61,Shield Max
+WKR-00453,Sanjay Thakur,+918248840063,MUM-AND,Mumbai,Andheri,Swiggy,8.5,14718,0.383,70,Shield Core
+WKR-00454,Ganesh Mishra,+918569046455,DEL-CP,Delhi NCR,Connaught Place,Swiggy,10.4,14811,0.972,46,Shield Max
+WKR-00455,Amit Pillai,+919118439497,PUN-KTH,Pune,Kothrud,Zomato,10.2,19587,0.709,72,Shield Core
+WKR-00456,Arun Singh,+917377830850,DEL-GGN,Delhi NCR,Gurgaon,Both,11.1,24311,0.599,16,Shield Core
+WKR-00457,Dinesh Das,+918394644803,PUN-KTH,Pune,Kothrud,Zomato,10.1,12899,0.809,29,Shield Core
+WKR-00458,Meena Chauhan,+918434688765,PUN-KTH,Pune,Kothrud,Both,8.1,19387,0.869,55,Shield Lite
+WKR-00459,Anita Gupta,+917131814429,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,13.4,15345,0.609,9,Shield Lite
+WKR-00460,Mahesh Singh,+918401277425,DEL-CP,Delhi NCR,Connaught Place,Swiggy,12.0,18176,0.6,31,Shield Core
+WKR-00461,Deepak Chauhan,+917510566174,BLR-INR,Bengaluru,Indiranagar,Zomato,12.2,26494,0.539,71,Shield Max
+WKR-00462,Priya Gupta,+919641820751,BLR-WHT,Bengaluru,Whitefield,Both,9.1,15182,0.78,82,Shield Core
+WKR-00463,Mohan Pandey,+917787451856,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,13.5,19450,0.58,84,Shield Core
+WKR-00464,Priya Kumar,+919347087473,BLR-WHT,Bengaluru,Whitefield,Both,10.3,15862,0.983,16,Shield Core
+WKR-00465,Deepak Verma,+919306076519,DEL-CP,Delhi NCR,Connaught Place,Zomato,9.3,24794,0.499,92,Shield Core
+WKR-00466,Sanjay Yadav,+917331326273,DEL-NOI,Delhi NCR,Noida Sec 18,Both,9.1,23928,0.443,98,Shield Core
+WKR-00467,Sunita Verma,+919298871765,MUM-AND,Mumbai,Andheri,Swiggy,13.8,21121,0.681,46,Shield Core
+WKR-00468,Arjun Chauhan,+919786647008,HYD-HIB,Hyderabad,HITEC City,Zomato,10.7,13344,0.543,72,Shield Core
+WKR-00469,Ravi Mishra,+917722117368,DEL-GGN,Delhi NCR,Gurgaon,Zomato,7.6,20290,0.863,58,Shield Core
+WKR-00470,Arjun Gupta,+919123741930,DEL-GGN,Delhi NCR,Gurgaon,Zomato,12.8,24211,0.792,96,Shield Lite
+WKR-00471,Sanjay Das,+919047798235,HYD-HIB,Hyderabad,HITEC City,Both,14.0,14857,0.762,75,Shield Core
+WKR-00472,Mohan Reddy,+919786210063,DEL-NOI,Delhi NCR,Noida Sec 18,Both,6.3,23769,0.972,70,Shield Core
+WKR-00473,Suresh Das,+917389474357,CHN-T-NAG,Chennai,T. Nagar,Swiggy,6.8,26279,0.837,62,Shield Max
+WKR-00474,Ravi Sharma,+919379546969,BLR-KRM,Bengaluru,Koramangala,Zomato,7.5,25837,0.47,50,Shield Lite
+WKR-00475,Ravi Verma,+919936669608,DEL-GGN,Delhi NCR,Gurgaon,Both,12.4,16992,0.555,58,Shield Core
+WKR-00476,Deepak Thakur,+918536561747,CHN-T-NAG,Chennai,T. Nagar,Swiggy,8.0,19255,0.843,43,Shield Core
+WKR-00477,Ravi Joshi,+918522431831,MUM-BDR,Mumbai,Bandra,Zomato,13.5,12200,0.722,84,Shield Lite
+WKR-00478,Mohan Das,+919076652365,MUM-AND,Mumbai,Andheri,Swiggy,13.9,19507,0.414,50,Shield Core
+WKR-00479,Mohan Patel,+919311893756,DEL-CP,Delhi NCR,Connaught Place,Swiggy,10.4,24646,0.366,38,Shield Max
+WKR-00480,Ravi Gupta,+918048575300,DEL-CP,Delhi NCR,Connaught Place,Zomato,12.9,27693,0.755,98,Shield Max
+WKR-00481,Mahesh Sharma,+917178837133,BLR-WHT,Bengaluru,Whitefield,Zomato,10.7,12133,0.889,28,Shield Core
+WKR-00482,Geeta Das,+918329995734,CHN-T-NAG,Chennai,T. Nagar,Swiggy,12.7,26676,0.457,68,Shield Max
+WKR-00483,Deepak Thakur,+918516049122,BLR-INR,Bengaluru,Indiranagar,Swiggy,6.1,22710,0.427,101,Shield Core
+WKR-00484,Rajesh Pillai,+919948642428,BLR-INR,Bengaluru,Indiranagar,Zomato,13.8,27311,0.368,24,Shield Lite
+WKR-00485,Mohan Kumar,+918417987371,BLR-KRM,Bengaluru,Koramangala,Zomato,11.2,16962,0.907,72,Shield Lite
+WKR-00486,Deepak Pandey,+918148397134,PUN-KTH,Pune,Kothrud,Zomato,8.8,13866,0.62,86,Shield Core
+WKR-00487,Geeta Gupta,+918544461604,MUM-AND,Mumbai,Andheri,Swiggy,13.1,27842,0.308,62,Shield Lite
+WKR-00488,Priya Singh,+918305255051,DEL-NOI,Delhi NCR,Noida Sec 18,Zomato,8.3,16927,0.872,21,Shield Max
+WKR-00489,Anita Kumar,+919624822419,MUM-DRV,Mumbai,Dharavi,Zomato,12.5,26720,0.357,44,Shield Core
+WKR-00490,Ganesh Chauhan,+918646491230,MUM-AND,Mumbai,Andheri,Swiggy,12.8,18473,0.958,27,Shield Max
+WKR-00491,Meena Pandey,+917094568210,MUM-DRV,Mumbai,Dharavi,Swiggy,10.7,18914,0.916,84,Shield Core
+WKR-00492,Ganesh Sharma,+919243596031,MUM-BDR,Mumbai,Bandra,Swiggy,12.8,20820,0.888,41,Shield Core
+WKR-00493,Ganesh Pandey,+919647150748,MUM-DRV,Mumbai,Dharavi,Zomato,12.1,25322,0.666,93,Shield Lite
+WKR-00494,Dinesh Pillai,+919022615828,MUM-BDR,Mumbai,Bandra,Swiggy,6.3,12038,0.546,3,Shield Core
+WKR-00495,Ramesh Reddy,+917061126864,MUM-DRV,Mumbai,Dharavi,Swiggy,12.2,20014,0.591,16,Shield Lite
+WKR-00496,Kiran Kumar,+919438297127,DEL-CP,Delhi NCR,Connaught Place,Swiggy,12.1,26342,0.324,4,Shield Core
+WKR-00497,Rahul Mishra,+918830856343,BLR-KRM,Bengaluru,Koramangala,Both,12.3,20002,0.702,74,Shield Max
+WKR-00498,Kavita Mishra,+917597927483,CHN-T-NAG,Chennai,T. Nagar,Both,13.4,13565,0.474,28,Shield Max
+WKR-00499,Rajesh Das,+918416635501,DEL-CP,Delhi NCR,Connaught Place,Zomato,13.4,21734,0.86,64,Shield Lite
+WKR-00500,Anita Kumar,+917814749082,BLR-WHT,Bengaluru,Whitefield,Zomato,8.4,23059,0.596,70,Shield Max

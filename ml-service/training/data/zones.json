@@ -1,0 +1,98 @@
+[
+  {
+    "zone_id": "BLR-KRM",
+    "city": "Bengaluru",
+    "area": "Koramangala",
+    "base_flood_risk": 0.6,
+    "base_aqi": 80,
+    "base_heat": 32
+  },
+  {
+    "zone_id": "BLR-INR",
+    "city": "Bengaluru",
+    "area": "Indiranagar",
+    "base_flood_risk": 0.5,
+    "base_aqi": 75,
+    "base_heat": 31
+  },
+  {
+    "zone_id": "BLR-WHT",
+    "city": "Bengaluru",
+    "area": "Whitefield",
+    "base_flood_risk": 0.7,
+    "base_aqi": 90,
+    "base_heat": 33
+  },
+  {
+    "zone_id": "MUM-DRV",
+    "city": "Mumbai",
+    "area": "Dharavi",
+    "base_flood_risk": 0.85,
+    "base_aqi": 110,
+    "base_heat": 34
+  },
+  {
+    "zone_id": "MUM-AND",
+    "city": "Mumbai",
+    "area": "Andheri",
+    "base_flood_risk": 0.75,
+    "base_aqi": 100,
+    "base_heat": 33
+  },
+  {
+    "zone_id": "MUM-BDR",
+    "city": "Mumbai",
+    "area": "Bandra",
+    "base_flood_risk": 0.65,
+    "base_aqi": 95,
+    "base_heat": 33
+  },
+  {
+    "zone_id": "DEL-NOI",
+    "city": "Delhi NCR",
+    "area": "Noida Sec 18",
+    "base_flood_risk": 0.4,
+    "base_aqi": 280,
+    "base_heat": 40
+  },
+  {
+    "zone_id": "DEL-CP",
+    "city": "Delhi NCR",
+    "area": "Connaught Place",
+    "base_flood_risk": 0.35,
+    "base_aqi": 260,
+    "base_heat": 39
+  },
+  {
+    "zone_id": "DEL-GGN",
+    "city": "Delhi NCR",
+    "area": "Gurgaon",
+    "base_flood_risk": 0.5,
+    "base_aqi": 300,
+    "base_heat": 41
+  },
+  {
+    "zone_id": "HYD-HIB",
+    "city": "Hyderabad",
+    "area": "HITEC City",
+    "base_flood_risk": 0.55,
+    "base_aqi": 85,
+    "base_heat": 36
+  },
+  {
+    "zone_id": "CHN-T-NAG",
+    "city": "Chennai",
+    "area": "T. Nagar",
+    "base_flood_risk": 0.8,
+    "base_aqi": 70,
+    "base_heat": 35
+  },
+  {
+    "zone_id": "PUN-KTH",
+    "city": "Pune",
+    "area": "Kothrud",
+    "base_flood_risk": 0.45,
+    "base_aqi": 65,
+    "base_heat": 31
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "feature_cols": [
+    "hours_deviation",
+    "claim_frequency_30d",
+    "zone_match",
+    "gps_distance_from_usual_km",
+    "active_orders_during_claim",
+    "zone_claim_rate",
+    "time_since_last_claim_days",
+    "worker_daily_hours"
+  ],
+  "thresholds": {
+    "auto_approve": 0.3,
+    "manual_review": [
+      0.3,
+      0.7
+    ],
+    "auto_reject": 0.7
+  },
+  "contamination": 0.08,
+  "score_range": [
+    0,
+    1
+  ]
+}

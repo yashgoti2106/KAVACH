@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>KAVACH — Worker App</title>
+  <meta name="description" content="KAVACH — Your income protection shield">
+  <meta name="theme-color" content="#0a0f1e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="worker-styles.css">
+</head>
+<body>
+  <div class="app-container" id="app">
+
+    <!-- ── Screen: Login ──────────────────────────────────── -->
+    <div class="screen active" id="screen-login">
+      <div class="login-wrapper">
+        <div class="login-logo">
+          <span class="login-shield">🛡️</span>
+          <h1 class="login-title">KAVACH</h1>
+          <p class="login-subtitle">Your Income Protection Shield</p>
+        </div>
+        <div class="login-card">
+          <div id="login-step-1">
+            <h2 class="login-heading">Login with OTP</h2>
+            <p class="login-desc">Enter your registered mobile number</p>
+            <div class="input-group">
+              <span class="input-prefix">+91</span>
+              <input type="tel" id="login-phone" placeholder="98765 43210" maxlength="10" class="phone-input">
+            </div>
+            <button class="btn-primary btn-full" onclick="sendOTP()">Send OTP</button>
+            <div class="login-lang">
+              <span class="lang-option active">English</span>
+              <span class="lang-option">हिंदी</span>
+              <span class="lang-option">ಕನ್ನಡ</span>
+              <span class="lang-option">தமிழ்</span>
+            </div>
+          </div>
+          <div id="login-step-2" style="display:none">
+            <h2 class="login-heading">Enter OTP</h2>
+            <p class="login-desc">Sent to <span id="otp-phone"></span></p>
+            <div class="otp-inputs">
+              <input type="text" maxlength="1" class="otp-box" oninput="otpNext(this,1)">
+              <input type="text" maxlength="1" class="otp-box" oninput="otpNext(this,2)">
+              <input type="text" maxlength="1" class="otp-box" oninput="otpNext(this,3)">
+              <input type="text" maxlength="1" class="otp-box" oninput="otpNext(this,4)">
+            </div>
+            <button class="btn-primary btn-full" onclick="verifyOTP()">Verify & Login</button>
+            <p class="resend-text">Didn't receive? <a href="#" onclick="sendOTP()">Resend OTP</a></p>
+          </div>
+        </div>
+        <p class="login-footer">Protected by Guidewire · DEVTrails 2026</p>
+      </div>
+    </div>
+
+    <!-- ── Screen: Home Dashboard ─────────────────────────── -->
+    <div class="screen" id="screen-home">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="top-bar-left">
+          <span class="greeting" id="greeting">Good Morning</span>
+          <h2 class="worker-name" id="worker-name">—</h2>
+        </div>
+        <div class="top-bar-right">
+          <div class="trust-badge" id="trust-badge">
+            <span class="trust-icon">⭐</span>
+            <span class="trust-value" id="trust-value">—</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coverage Card -->
+      <div class="coverage-card" id="coverage-card">
+        <div class="coverage-status">
+          <span class="coverage-dot active"></span>
+          <span class="coverage-label">ACTIVE COVERAGE</span>
+        </div>
+        <div class="coverage-plan" id="coverage-plan">Shield Core</div>
+        <div class="coverage-details">
+          <div class="coverage-item">
+            <span class="coverage-item-label">Premium</span>
+            <span class="coverage-item-value" id="coverage-premium">₹49/wk</span>
+          </div>
+          <div class="coverage-divider"></div>
+          <div class="coverage-item">
+            <span class="coverage-item-label">Max Coverage</span>
+            <span class="coverage-item-value" id="coverage-max">₹1,200/wk</span>
+          </div>
+          <div class="coverage-divider"></div>
+          <div class="coverage-item">
+            <span class="coverage-item-label">Valid Until</span>
+            <span class="coverage-item-value" id="coverage-end">—</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zone Risk Forecast -->
+      <div class="section-card">
+        <div class="section-header">
+          <h3>🌤️ Zone Risk Forecast</h3>
+          <span class="zone-badge" id="zone-badge">—</span>
+        </div>
+        <div class="risk-bars" id="risk-bars">
+          <div class="risk-bar-item">
+            <div class="risk-bar-label"><span>🌧️ Rain</span><span id="risk-rain">Low</span></div>
+            <div class="risk-bar-track"><div class="risk-bar-fill risk-low" id="risk-rain-bar" style="width:20%"></div></div>
+          </div>
+          <div class="risk-bar-item">
+            <div class="risk-bar-label"><span>🌡️ Heat</span><span id="risk-heat">Low</span></div>
+            <div class="risk-bar-track"><div class="risk-bar-fill risk-low" id="risk-heat-bar" style="width:15%"></div></div>
+          </div>
+          <div class="risk-bar-item">
+            <div class="risk-bar-label"><span>🏭 AQI</span><span id="risk-aqi">Low</span></div>
+            <div class="risk-bar-track"><div class="risk-bar-fill risk-low" id="risk-aqi-bar" style="width:10%"></div></div>
+          </div>
+        </div>
+        <p class="risk-note" id="risk-note">Your zone has low risk this week. Ride safe!</p>
+      </div>
+
+      <!-- Quick Stats -->
+      <div class="quick-stats">
+        <div class="quick-stat" onclick="showScreen('payouts')">
+          <span class="quick-stat-value" id="total-protected">₹0</span>
+          <span class="quick-stat-label">Total Protected</span>
+        </div>
+        <div class="quick-stat" onclick="showScreen('payouts')">
+          <span class="quick-stat-value" id="total-claims">0</span>
+          <span class="quick-stat-label">Claims Made</span>
+        </div>
+      </div>
+
+      <!-- Recent Payouts -->
+      <div class="section-card">
+        <div class="section-header">
+          <h3>💸 Recent Payouts</h3>
+          <a href="#" class="see-all" onclick="showScreen('payouts')">See All →</a>
+        </div>
+        <div id="recent-payouts" class="payout-list">
+          <p class="empty-state">No payouts yet. You're covered for disruptions!</p>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation -->
+      <nav class="bottom-nav">
+        <button class="bottom-nav-item active" onclick="showScreen('home')">
+          <span class="bottom-icon">🏠</span>
+          <span>Home</span>
+        </button>
+        <button class="bottom-nav-item" onclick="showScreen('payouts')">
+          <span class="bottom-icon">💸</span>
+          <span>Payouts</span>
+        </button>
+        <button class="bottom-nav-item" onclick="showScreen('plans')">
+          <span class="bottom-icon">🛡️</span>
+          <span>Plans</span>
+        </button>
+        <button class="bottom-nav-item" onclick="showScreen('profile')">
+          <span class="bottom-icon">👤</span>
+          <span>Profile</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- ── Screen: Payouts ────────────────────────────────── -->
+    <div class="screen" id="screen-payouts">
+      <div class="screen-top-bar">
+        <button class="back-btn" onclick="showScreen('home')">← Back</button>
+        <h2>💸 Payout History</h2>
+      </div>
+      <div class="payout-summary">
+        <div class="payout-summary-card">
+          <span class="payout-summary-label">Total Protected</span>
+          <span class="payout-summary-value" id="payout-total">₹0</span>
+        </div>
+      </div>
+      <div id="payout-list-full" class="payout-list">
+        <p class="empty-state">No payouts yet</p>
+      </div>
+      <nav class="bottom-nav">
+        <button class="bottom-nav-item" onclick="showScreen('home')"><span class="bottom-icon">🏠</span><span>Home</span></button>
+        <button class="bottom-nav-item active" onclick="showScreen('payouts')"><span class="bottom-icon">💸</span><span>Payouts</span></button>
+        <button class="bottom-nav-item" onclick="showScreen('plans')"><span class="bottom-icon">🛡️</span><span>Plans</span></button>
+        <button class="bottom-nav-item" onclick="showScreen('profile')"><span class="bottom-icon">👤</span><span>Profile</span></button>
+      </nav>
+    </div>
+
+    <!-- ── Screen: Plans ──────────────────────────────────── -->
+    <div class="screen" id="screen-plans">
+      <div class="screen-top-bar">
+        <button class="back-btn" onclick="showScreen('home')">← Back</button>
+        <h2>🛡️ Choose Your Plan</h2>
+      </div>
+      <div class="ai-recommendation" id="ai-recommendation" style="display:none">
+        <span class="ai-badge">🤖 AI Recommended</span>
+        <p id="ai-rec-text"></p>
+      </div>
+      <div class="plans-list">
+        <div class="plan-card" onclick="selectPlan('Shield Lite')">
+          <div class="plan-card-header plan-lite">
+            <span class="plan-emoji">🟢</span>
+            <h3>Shield Lite</h3>
+          </div>
+          <div class="plan-card-body">
+            <div class="plan-price">₹29<span>/week</span></div>
+            <div class="plan-coverage">Max Coverage: ₹750/week</div>
+            <ul class="plan-features">
+              <li>✅ Rain & heat protection</li>
+              <li>✅ Auto payouts via UPI</li>
+              <li>✅ Basic zone coverage</li>
+              <li>Best for: Low-risk zones, < 8 hrs/day</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card recommended" onclick="selectPlan('Shield Core')">
+          <div class="plan-badge-rec">MOST POPULAR</div>
+          <div class="plan-card-header plan-core">
+            <span class="plan-emoji">🔵</span>
+            <h3>Shield Core</h3>
+          </div>
+          <div class="plan-card-body">
+            <div class="plan-price">₹49<span>/week</span></div>
+            <div class="plan-coverage">Max Coverage: ₹1,200/week</div>
+            <ul class="plan-features">
+              <li>✅ All 6 trigger types covered</li>
+              <li>✅ Auto payouts via UPI</li>
+              <li>✅ Priority fraud clearance</li>
+              <li>Best for: Standard riders, moderate risk</li>
+            </ul>
+          </div>
+        </div>
+        <div class="plan-card" onclick="selectPlan('Shield Max')">
+          <div class="plan-card-header plan-max">
+            <span class="plan-emoji">🟡</span>
+            <h3>Shield Max</h3>
+          </div>
+          <div class="plan-card-body">
+            <div class="plan-price">₹79<span>/week</span></div>
+            <div class="plan-coverage">Max Coverage: ₹2,000/week</div>
+            <ul class="plan-features">
+              <li>✅ All 6 trigger types covered</li>
+              <li>✅ Instant UPI payouts</li>
+              <li>✅ Premium trust benefits</li>
+              <li>Best for: High-risk zones, 10+ hrs/day</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <nav class="bottom-nav">
+        <button class="bottom-nav-item" onclick="showScreen('home')"><span class="bottom-icon">🏠</span><span>Home</span></button>
+        <button class="bottom-nav-item" onclick="showScreen('payouts')"><span class="bottom-icon">💸</span><span>Payouts</span></button>
+        <button class="bottom-nav-item active" onclick="showScreen('plans')"><span class="bottom-icon">🛡️</span><span>Plans</span></button>
+        <button class="bottom-nav-item" onclick="showScreen('profile')"><span class="bottom-icon">👤</span><span>Profile</span></button>
+      </nav>
+    </div>
+
+    <!-- ── Screen: Profile ────────────────────────────────── -->
+    <div class="screen" id="screen-profile">
+      <div class="screen-top-bar">
+        <button class="back-btn" onclick="showScreen('home')">← Back</button>
+        <h2>👤 My Profile</h2>
+      </div>
+      <div class="profile-header">
+        <div class="profile-avatar" id="profile-avatar">R</div>
+        <h3 id="profile-name">—</h3>
+        <p class="profile-zone" id="profile-zone">—</p>
+      </div>
+      <div class="profile-stats">
+        <div class="profile-stat">
+          <span class="profile-stat-value" id="profile-platform">—</span>
+          <span class="profile-stat-label">Platform</span>
+        </div>
+        <div class="profile-stat">
+          <span class="profile-stat-value" id="profile-hours">—</span>
+          <span class="profile-stat-label">Hrs/Day</span>
+        </div>
+        <div class="profile-stat">
+          <span class="profile-stat-value" id="profile-weeks">—</span>
+          <span class="profile-stat-label">Weeks Active</span>
+        </div>
+      </div>
+      <div class="section-card">
+        <h3 class="section-h3">⭐ Trust Score</h3>
+        <div class="trust-meter">
+          <div class="trust-meter-track">
+            <div class="trust-meter-fill" id="trust-meter-fill" style="width:50%"></div>
+          </div>
+          <div class="trust-meter-labels">
+            <span>0.0</span>
+            <span id="trust-score-display">0.50</span>
+            <span>1.0</span>
+          </div>
+        </div>
+        <p class="trust-desc" id="trust-desc">Your trust score improves with each legitimate claim. Higher trust = lower premiums!</p>
+      </div>
+      <div class="section-card">
+        <h3 class="section-h3">ℹ️ Account Info</h3>
+        <div class="info-row"><span>Phone</span><span id="profile-phone">—</span></div>
+        <div class="info-row"><span>Worker ID</span><span id="profile-id">—</span></div>
+        <div class="info-row"><span>Monthly Earnings</span><span id="profile-earnings">—</span></div>
+      </div>
+      <button class="btn-logout" onclick="logout()">Logout</button>
+      <nav class="bottom-nav">
+        <button class="bottom-nav-item" onclick="showScreen('home')"><span class="bottom-icon">🏠</span><span>Home</span></button>
+        <button class="bottom-nav-item" onclick="showScreen('payouts')"><span class="bottom-icon">💸</span><span>Payouts</span></button>
+        <button class="bottom-nav-item" onclick="showScreen('plans')"><span class="bottom-icon">🛡️</span><span>Plans</span></button>
+        <button class="bottom-nav-item active" onclick="showScreen('profile')"><span class="bottom-icon">👤</span><span>Profile</span></button>
+      </nav>
+    </div>
+
+  </div>
+  <script src="worker-app.js"></script>
+</body>
+</html>

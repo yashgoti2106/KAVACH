@@ -1,0 +1,86 @@
+{
+  "BLR-KRM": {
+    "avg_rain": 10.81,
+    "avg_temp": 28.4,
+    "avg_aqi": 62.0,
+    "avg_disruption": 0.0825,
+    "max_disruption": 0.4941
+  },
+  "BLR-INR": {
+    "avg_rain": 7.73,
+    "avg_temp": 27.3,
+    "avg_aqi": 54.0,
+    "avg_disruption": 0.0421,
+    "max_disruption": 0.4452
+  },
+  "BLR-WHT": {
+    "avg_rain": 13.68,
+    "avg_temp": 28.2,
+    "avg_aqi": 64.0,
+    "avg_disruption": 0.1079,
+    "max_disruption": 0.5176
+  },
+  "MUM-DRV": {
+    "avg_rain": 19.72,
+    "avg_temp": 30.3,
+    "avg_aqi": 81.0,
+    "avg_disruption": 0.1309,
+    "max_disruption": 0.5638
+  },
+  "MUM-AND": {
+    "avg_rain": 15.97,
+    "avg_temp": 30.4,
+    "avg_aqi": 76.0,
+    "avg_disruption": 0.1133,
+    "max_disruption": 0.4999
+  },
+  "MUM-BDR": {
+    "avg_rain": 13.25,
+    "avg_temp": 29.1,
+    "avg_aqi": 69.0,
+    "avg_disruption": 0.1056,
+    "max_disruption": 0.5223
+  },
+  "DEL-NOI": {
+    "avg_rain": 5.74,
+    "avg_temp": 32.3,
+    "avg_aqi": 254.0,
+    "avg_disruption": 0.0972,
+    "max_disruption": 0.6664
+  },
+  "DEL-CP": {
+    "avg_rain": 5.04,
+    "avg_temp": 33.1,
+    "avg_aqi": 278.0,
+    "avg_disruption": 0.1175,
+    "max_disruption": 0.6788
+  },
+  "DEL-GGN": {
+    "avg_rain": 4.92,
+    "avg_temp": 34.3,
+    "avg_aqi": 316.0,
+    "avg_disruption": 0.1488,
+    "max_disruption": 0.6688
+  },
+  "HYD-HIB": {
+    "avg_rain": 7.22,
+    "avg_temp": 33.4,
+    "avg_aqi": 64.0,
+    "avg_disruption": 0.038,
+    "max_disruption": 0.4776
+  },
+  "CHN-T-NAG": {
+    "avg_rain": 11.98,
+    "avg_temp": 32.6,
+    "avg_aqi": 50.0,
+    "avg_disruption": 0.0938,
+    "max_disruption": 0.5051
+  },
+  "PUN-KTH": {
+    "avg_rain": 5.28,
+    "avg_temp": 28.3,
+    "avg_aqi": 55.0,
+    "avg_disruption": 0.0217,
+    "max_disruption": 0.4501
+  }
+}

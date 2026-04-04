@@ -1,0 +1,109 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Worker {
+  worker_id        String   @id
+  name             String
+  phone            String   @unique
+  password_hash    String?
+  email            String?  @unique
+  firebase_uid     String?  @unique
+  zone_id          String
+  city             String
+  area             String
+  latitude         Float?
+  longitude        Float?
+  platform         String   @default("Zomato")
+  upi_id           String?
+  avg_daily_hours  Float    @default(8)
+  monthly_earnings Int      @default(18000)
+  trust_score      Float    @default(0.5)
+  weeks_active     Int      @default(0)
+  status           String   @default("active")
+  created_at       DateTime @default(now())
+
+  policies Policy[]
+  claims   Claim[]
+  messages ChatMessage[]
+
+  @@index([zone_id])
+  @@index([city])
+  @@index([status])
+}
+
+model Policy {
+  policy_id      String   @id
+  worker_id      String
+  plan           String
+  premium_amount Int
+  max_coverage   Int
+  status         String   @default("active")
+  start_date     String
+  end_date       String
+  created_at     DateTime @default(now())
+
+  worker Worker @relation(fields: [worker_id], references: [worker_id])
+  claims Claim[]
+
+  @@index([worker_id])
+  @@index([status])
+}
+
+model Claim {
+  claim_id          String   @id
+  worker_id         String
+  policy_id         String
+  trigger_type      String
+  trigger_value     Float    @default(0)
+  payout_amount     Float    @default(0)
+  fraud_score       Float    @default(0)
+  fraud_decision    String   @default("pending")
+  fraud_explanation String?
+  status            String   @default("pending")
+  resolved_at       DateTime?
+  created_at        DateTime @default(now())
+
+  worker Worker @relation(fields: [worker_id], references: [worker_id])
+  policy Policy @relation(fields: [policy_id], references: [policy_id])
+
+  @@index([worker_id])
+  @@index([status])
+  @@index([trigger_type])
+}
+
+model TriggerEvent {
+  event_id       String   @id
+  zone_id        String
+  trigger_type   String
+  current_value  Float
+  duration_hours Float
+  triggered      Boolean  @default(false)
+  payout_min     Float    @default(0)
+  payout_max     Float    @default(0)
+  confidence     Float    @default(0)
+  details        String?
+  source         String   @default("api_check")
+  created_at     DateTime @default(now())
+
+  @@index([zone_id])
+  @@index([trigger_type])
+}
+
+model ChatMessage {
+  id         String   @id @default(cuid())
+  worker_id  String
+  sender     String   // "worker" | "admin"
+  text       String
+  created_at DateTime @default(now())
+
+  worker Worker @relation(fields: [worker_id], references: [worker_id])
+
+  @@index([worker_id])
+  @@index([created_at])
+}

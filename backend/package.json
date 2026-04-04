@@ -1,0 +1,22 @@
+{
+  "name": "kavach-backend",
+  "version": "1.0.0",
+  "description": "KAVACH - AI-Powered Parametric Income Shield for Gig Workers - Backend API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.2",
+    "axios": "^1.7.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "ioredis": "^5.10.1"
+  },
+  "devDependencies": {
+    "dotenv": "^17.3.1",
+    "prisma": "^6.19.2"
+  }
+}

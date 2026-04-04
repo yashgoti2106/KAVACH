@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAVACH — Admin Dashboard</title>
+  <meta name="description" content="AI-Powered Parametric Income Shield for Gig Workers - Admin Dashboard">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">
+        <span class="logo-icon">🛡️</span>
+        <div>
+          <h1 class="logo-text">KAVACH</h1>
+          <span class="logo-sub">Admin Dashboard</span>
+        </div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-page="overview" onclick="switchPage('overview')">
+        <span class="nav-icon">📊</span> Overview
+      </a>
+      <a href="#" class="nav-item" data-page="workers" onclick="switchPage('workers')">
+        <span class="nav-icon">👥</span> Workers
+      </a>
+      <a href="#" class="nav-item" data-page="policies" onclick="switchPage('policies')">
+        <span class="nav-icon">📋</span> Policies
+      </a>
+      <a href="#" class="nav-item" data-page="claims" onclick="switchPage('claims')">
+        <span class="nav-icon">📝</span> Claims
+      </a>
+      <a href="#" class="nav-item" data-page="triggers" onclick="switchPage('triggers')">
+        <span class="nav-icon">⚡</span> Triggers
+      </a>
+      <a href="#" class="nav-item" data-page="simulate" onclick="switchPage('simulate')">
+        <span class="nav-icon">🎮</span> Simulate
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="status-dot online"></div>
+      <span>ML Service: Active</span>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Overview Page -->
+    <div class="page active" id="page-overview">
+      <div class="page-header">
+        <h2>Dashboard Overview</h2>
+        <button class="btn btn-primary" onclick="refreshDashboard()">🔄 Refresh</button>
+      </div>
+
+      <div class="stats-grid" id="stats-grid">
+        <div class="stat-card stat-blue">
+          <div class="stat-icon">👥</div>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-workers">—</span>
+            <span class="stat-label">Active Workers</span>
+          </div>
+        </div>
+        <div class="stat-card stat-green">
+          <div class="stat-icon">📋</div>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-policies">—</span>
+            <span class="stat-label">Active Policies</span>
+          </div>
+        </div>
+        <div class="stat-card stat-orange">
+          <div class="stat-icon">📝</div>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-claims">—</span>
+            <span class="stat-label">Total Claims</span>
+          </div>
+        </div>
+        <div class="stat-card stat-purple">
+          <div class="stat-icon">💸</div>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-payouts">—</span>
+            <span class="stat-label">Total Payouts</span>
+          </div>
+        </div>
+        <div class="stat-card stat-teal">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-triggers">—</span>
+            <span class="stat-label">Triggers Fired</span>
+          </div>
+        </div>
+        <div class="stat-card stat-pink">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-info">
+            <span class="stat-value" id="stat-trust">—</span>
+            <span class="stat-label">Avg Trust Score</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">📍 Zone Breakdown</h3>
+          <div id="zone-breakdown" class="table-container"></div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">📋 Plan Distribution</h3>
+          <div id="plan-distribution" class="plan-bars"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">🕐 Recent Activity</h3>
+        <div id="recent-activity" class="table-container"></div>
+      </div>
+    </div>
+
+    <!-- Workers Page -->
+    <div class="page" id="page-workers">
+      <div class="page-header">
+        <h2>Workers</h2>
+        <div class="header-actions">
+          <input type="text" class="search-input" id="worker-search" placeholder="Search workers..." oninput="loadWorkers()">
+          <button class="btn btn-primary" onclick="showRegisterModal()">+ Register Worker</button>
+        </div>
+      </div>
+      <div class="card">
+        <div id="workers-table" class="table-container"></div>
+      </div>
+    </div>
+
+    <!-- Policies Page -->
+    <div class="page" id="page-policies">
+      <div class="page-header">
+        <h2>Policies</h2>
+        <button class="btn btn-primary" onclick="showPremiumCalcModal()">🤖 Calculate Premium</button>
+      </div>
+      <div class="card">
+        <div id="policies-table" class="table-container"></div>
+      </div>
+    </div>
+
+    <!-- Claims Page -->
+    <div class="page" id="page-claims">
+      <div class="page-header">
+        <h2>Claims & Fraud Detection</h2>
+        <div class="header-actions">
+          <select id="claims-filter" onchange="loadClaims()">
+            <option value="">All Claims</option>
+            <option value="approved">✅ Approved</option>
+            <option value="rejected">❌ Rejected</option>
+            <option value="under_review">🔍 Under Review</option>
+          </select>
+        </div>
+      </div>
+      <div class="card">
+        <div id="claims-table" class="table-container"></div>
+      </div>
+    </div>
+
+    <!-- Triggers Page -->
+    <div class="page" id="page-triggers">
+      <div class="page-header">
+        <h2>Parametric Trigger Events</h2>
+      </div>
+      <div class="card">
+        <div id="triggers-table" class="table-container"></div>
+      </div>
+    </div>
+
+    <!-- Simulate Page -->
+    <div class="page" id="page-simulate">
+      <div class="page-header">
+        <h2>🎮 Trigger Simulation</h2>
+        <p class="page-subtitle">Test parametric triggers to see how KAVACH responds to disruption events</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">Select Scenario</h3>
+          <div class="sim-grid">
+            <button class="sim-btn" onclick="simulate('monsoon_rain', 'MUM-DRV')">
+              <span class="sim-icon">🌧️</span>
+              <span class="sim-label">Mumbai Monsoon (25mm/hr)</span>
+            </button>
+            <button class="sim-btn" onclick="simulate('extreme_heat', 'DEL-NOI')">
+              <span class="sim-icon">🌡️</span>
+              <span class="sim-label">Delhi Heat Wave (48°C)</span>
+            </button>
+            <button class="sim-btn" onclick="simulate('delhi_pollution', 'DEL-GGN')">
+              <span class="sim-icon">🏭</span>
+              <span class="sim-label">Gurgaon AQI 450</span>
+            </button>
+            <button class="sim-btn" onclick="simulate('curfew', 'DEL-NOI')">
+              <span class="sim-icon">🚧</span>
+              <span class="sim-label">Noida Curfew / Strike</span>
+            </button>
+            <button class="sim-btn" onclick="simulate('app_crash', 'BLR-KRM')">
+              <span class="sim-icon">📵</span>
+              <span class="sim-label">Swiggy Outage (3hrs)</span>
+            </button>
+            <button class="sim-btn" onclick="simulate('delhi_fog', 'DEL-NOI')">
+              <span class="sim-icon">🌫️</span>
+              <span class="sim-label">Dense Fog (30m viz)</span>
+            </button>
+            <button class="sim-btn sim-btn-safe" onclick="simulate('light_rain', 'BLR-INR')">
+              <span class="sim-icon">🌦️</span>
+              <span class="sim-label">Light Rain (should NOT trigger)</span>
+            </button>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Simulation Result</h3>
+          <div id="sim-result" class="sim-result">
+            <p class="sim-placeholder">Select a scenario to run a simulation...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">🤖 Premium Calculator</h3>
+        <div class="premium-calc">
+          <select id="calc-worker" class="search-input">
+            <option value="">Select a worker...</option>
+          </select>
+          <button class="btn btn-primary" onclick="calculatePremium()">Calculate AI Premium</button>
+          <div id="premium-result" class="sim-result" style="margin-top:1rem;"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3 id="modal-title">Modal</h3>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

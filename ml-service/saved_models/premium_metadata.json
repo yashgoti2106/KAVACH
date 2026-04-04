@@ -1,0 +1,26 @@
+{
+  "feature_cols": [
+    "zone_flood_risk",
+    "zone_aqi_avg",
+    "zone_heat_index",
+    "forecast_rain_7d_mm",
+    "forecast_max_temp",
+    "worker_daily_hours",
+    "platform_demand_score",
+    "trust_score",
+    "weeks_active",
+    "season_encoded"
+  ],
+  "season_map": {
+    "normal": 0,
+    "winter": 1,
+    "summer": 2,
+    "monsoon": 3
+  },
+  "mae": 2.663893281555176,
+  "r2": 0.7647195402551719,
+  "premium_range": [
+    29,
+    79
+  ]
+}

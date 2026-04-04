@@ -1,0 +1,8 @@
+{
+  "name": "kavach-frontend",
+  "version": "1.0.0",
+  "description": "KAVACH Admin Dashboard",
+  "scripts": {
+    "dev": "npx -y serve ."
+  }
+}
