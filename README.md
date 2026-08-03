@@ -300,8 +300,8 @@ KAVACH/
 
 | # | Name | Role |
 |---|---|---|
-| 1 | Hetvi Thakkar | Backend Engineer & Team Lead |
-| 2 | Yash Ashok Goti | ML / AI Engineer |
+| 1 | Hetvi Thakkar | Backend Engineer |
+| 2 | Yash Ashok Goti | ML / AI Engineer & Team Lead|
 | 3 | Satyam Patel | Mobile Developer |
 | 4 | Krunal Gohel | Frontend Developer |
 | 5 | Esha Parmar | Product Designer & QA |
